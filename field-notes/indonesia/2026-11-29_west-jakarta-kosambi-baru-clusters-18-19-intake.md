@@ -156,7 +156,7 @@ New or repeated name-like strings in these clusters:
 - **Akim** — part of Bakmi Bangka Akim; repeated mention across Clusters 18–19, not a second entity by default.
 - **drg. Lusiana** — part of drg. Lusiana Kosambi listing; identity/registration not verified.
 - **Agatha** — part of Agatha Shop listing; identity/ownership not verified.
-- **Ingარდ Joshua / “INGGARD JOSHUA. SE”** — reported banner transcription only; exact spelling and political identity not verified.
+- **Ingard Joshua / “INGGARD JOSHUA. SE”** — reported banner transcription only; exact spelling and political identity not verified.
 
 No count of unique people is assigned. Business-name tokens and banner text are not a verified personal-identity dataset.
 
