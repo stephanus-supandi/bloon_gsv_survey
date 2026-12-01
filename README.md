@@ -133,6 +133,8 @@ Forensic Street View survey of urban POIs, spatial continuity, metadata drift, a
 - [JSON Schema: site](schemas/site.schema.json), [POI](schemas/poi.schema.json), [observation](schemas/observation.schema.json), and [relationship](schemas/relationship.schema.json) — target validation schemas; legacy master files have not yet been migrated.
 
 ## Recent international intake
+- [Tunceli (Dersim), Türkiye — June 2024 town-centre business-corridor intake (2026-12-02)](field-notes/international/2026-12-02_tunceli-dersim-june-2024-business-corridor-intake.md) — preserves user-described observations across Avukat Ali Demir, Seyran, Cengiz Topel, Kıbrıs, Sanat, Opr. Dr. Mehmet Kahraman and Ata streets; separates reported businesses and wedding-service cluster hypotheses from verified facts, records the MNG/DHL temporal-label lead, and explicitly keeps the Tunceli inventory separate from the Jamal Khashoggi investigation. Original imagery and numbered source placeholders were not independently inspected; no coordinates or master CSV changes.
+
 
 - [Petaling Jaya, Selangor — Taman Megah / Taman SEA three-batch intake (2026-12-01)](field-notes/international/2026-12-01_petaling-jaya-taman-megah-taman-sea-three-batch-intake.md) — preserves 60 user-described screenshot observations across SS 23/11, SS 23/13, SS 23/15, SS 24/13 and LDP frontage; separates March 2026 and July 2024 imagery epochs, records repeated POIs as re-observations, and isolates the separate Pho King / Phoa Keng Hek name-search lead without asserting a connection. Original 60 screenshots not independently inspected; no coordinates or master CSV changes.
 
