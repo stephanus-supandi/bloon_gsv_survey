@@ -156,3 +156,155 @@ These are user-reported cumulative estimates, not a recomputed dataset count. Ca
 **Repository action:** This index is a text consolidation of user-reported visual observations and reported external-search findings. No original images were independently inspected; no coordinates, stable POI IDs, or legacy master CSV records were created or changed.
 
 **BLOON rule: GOBLOK BOLEH. NGARANG JANGAN.**
+
+
+---
+
+## 10. Supplemental visual intake — continuation through Jl. Raya Mekar
+
+**Intake update:** 2026-12-02  
+**Reported imagery epoch:** February 2026  
+**Reported session labels:** 33–34 min  
+**Reported corridor:** Jl. Raya Pisangan / Jl. Karang Satria / Jl. Raya Mekar, Tambun Utara  
+**Status:** USER_REPORTED_VISUAL_DESCRIPTIONS · ORIGINAL_FRAMES_NOT_INDEPENDENTLY_INSPECTED · NO_COORDINATES · NO_MASTER_CSV_MUTATION
+
+This section appends subsequent user-described frames. Names and spelling are preserved as reported. Repeated sightings are observations, not automatically new businesses. No stable POI IDs, coordinates, legal ownership relationships or exact frontage boundaries are asserted.
+
+### 10.1 Additional POIs and reported visual relationships
+
+| POI / label | Reported scene and metadata | Working assessment |
+|---|---|---|
+| Toko Kue Bolu “Agus Cake” | Stall row; partial “TOKO BOLU … AGUS” and “NASI GORENG SPESIAL” boards; POI thumbnail reportedly shows bolu and fried snacks; Gg. Pandi text below pin. | PHOTO_SUPPORTED_NAME_CANDIDATE; sign partial. |
+| Jofermotor2 | Same row; no readable matching sign; Gg. Pandi repeated. | VISUAL_PARTIAL; “2” does not prove a branch network. |
+| Rifqi Aquarium | Kiosk with hanging brooms/tools; POI thumbnail reportedly shows “RIFQI AQU…” and freshwater ornamental fish/feed text. | PHOTO_SUPPORTED_IDENTITY_CANDIDATE; thumbnail is separate from frontage evidence. |
+| REFLEKSI PIJAT FULL BODY | Pin in row where visible board reads “RM UNITINA”; no massage sign. EAST GINZA treated as advertising, not location anchor. | VISUAL_MISMATCH_CANDIDATE. |
+| Soto Mie Bogor Kang Sulle | Pin in same reported row; thumbnail reportedly shows soto crackers; visible signs include “BAKSO ES CAMPUR”, “AKI” and motorcycle workshop text. | PHOTO_SUPPORTED_CATEGORY_CANDIDATE; frontage unresolved. |
+| Risky Athar Motor Repair Shop | Pin reportedly on green “BENGKEL RISKY ATHAR MOTOR” banner; adjacent “AKI” board. | VISUAL_MATCH_REPORTED. |
+| OTA 95 SUN BATTERY Toko aki MOBIL - Forklip - ALAT Berat | Reported 5.0 (269), Car Battery Store; “AKI MOBIL” banner, red flag and car visible. | VISUAL_MATCH_REPORTED; long stacked name. Review count is platform metadata, not proof of business scale. |
+| Triaoni WEDDING GALLERY | Bridal-shop listing pin in battery-shop row; no wedding sign reported. | VISUAL_PARTIAL / PIN_OFFSET_CANDIDATE. |
+| Toko Ashila | Pin at green-fenced residence without matching sign. | RESIDENTIAL_FRONTAGE_CANDIDATE; not evidence of a fake listing. |
+| Oni Beauty | Pin at/near same residential frontage; no salon sign. | RESIDENTIAL_FRONTAGE_CANDIDATE. |
+| Agote 2 Fried Chicken (Geprek & Original) | Two reported angles: partly built bamboo/wood structure, then green fence, utility pole, graffiti wall and bamboo doorway; no chicken sign; reported 5.0 (1), temporarily closed. | TWO_ANGLE_VISUAL_MISMATCH_CANDIDATE; weak listing indicators do not prove fabrication. |
+| Bebek & Ayam Kampung Mas Budi - Tambun | Red banner reportedly reads “MAS BUDI — PRASMANAN, AMBIL SENDIRI SEPUASNYA”; reported 4.5 (216), Rp25–50K. Later angle shows same kiosk row but pin in las-workshop row, not at large banner. | SIGNAGE_AND_DIRECTIONAL_SIGN_REVIEW; banner may be directional, not premises. |
+| Restu Jaya Mandiri | Same reported row as Mas Budi; “BENGKEL LAS RJM” / “LAS” signage. | ACRONYM_SIGNAGE_MATCH_CANDIDATE. |
+| Azkia motor | Banner reportedly reads “AZKIA MOTOR Jual Beli Tukar Tambah Motor”; card category Car dealer. | CATEGORY_MISMATCH_REPORTED. |
+| ICHAL CELL | Pin at grey wall / fruit-import frontage with bamboo fence; no cell-shop sign. | VISUAL_MISMATCH_CANDIDATE. |
+| CHCHAL CELL | Later listing reportedly at same grey-wall site; user considers it typo duplication of ICHAL CELL. | TYPO_DUPLICATE_CANDIDATE; retain separately until source frames/cards and pin positions are compared. |
+| Antri Group Ayam Bakar Ikan Bakar Kalasan | Second sighting; still no matching sign reported. | REPEAT_OBSERVATION / VISUAL_PARTIAL. |
+| Istana kaos kaki | Reported 5.0 (1), Clothing Store; same kiosk row, no matching sign. | VISUAL_PARTIAL. |
+| Toko - Eva Madura 02 | Second sighting in row near large tree; “Jl. R…” text visible. | REPEAT_OBSERVATION / VISUAL_PARTIAL. |
+| Kedai Tajnan Kene Bae | Reported 5.0 (1), Cafe; pin reportedly overlaps grey-wall zone associated with ICHAL/CHCHAL and another shopping pin; no matching sign. | MULTI_POI_OVERLAP_CANDIDATE; do not merge. |
+| Bakso Kang Mus Thofa | Pin at plain concrete/tile unit; red board reads “MIE AYAM BAKSO ES CAMPUR”, reportedly same board/row as Soto Mie Bogor Kang Sulle. | VISUAL_PARTIAL; possible co-location or pin offset, not established. |
+| TK AHSAN | Educational Institution listing pin reportedly on kiosk roof with detergent and cigarette banners; no kindergarten sign. | CATEGORY_FACADE_CONFLICT; mixed-use or hidden premises possible, unverified. |
+| Warteg Pakgendut | Pin in kiosk row; green-domed mosque in background; graduation-cap map icon reportedly appears at TK AHSAN pin to the right. | VISUAL_PARTIAL; mosque is a landmark anchor, not proof of frontage. |
+| NASI GORENG GILA KAMBING 88 | Reported 4.7 (75), Rp1–50K, opens 5 pm; same generic menu phrase reported in Rambutan corridor. | MENU_NAME_COLLISION; wording is not a cross-corridor identity key. |
+| Bakso Solo 3 Putri | Reported 5.0 (1); pin at blue-tarp kiosk and bamboo fence, no sign. | VISUAL_PARTIAL. |
+| Ketoprak Cirebon Pisangan | Reported 4.3 (28); pin at old wooden door with “BONEK 19…” graffiti, vertical “LAS LA…” text and partial neighboring sign. | VISUAL_PARTIAL; graffiti/sign fragments act as row anchors. |
+| Mas Budi directional banner | Red “MAS BUDI PRASMANAN AMBIL SENDIRI” banner reportedly has yellow arrow at roadside/open-field edge; separate POI pin appears in las-workshop row. | DIRECTIONAL_SIGN_CANDIDATE; do not treat arrow-bearing banner as premises address. |
+| CHCHAL/ICHAL/Tajnan grey-wall zone | Wide angle reportedly shows blue tent, road-work/gotong-royong activity and grey wall; pins overlap across zone. | MULTI_POI_OVERLAP_CANDIDATE; road-work scene is temporary context. |
+| TOKO SEMBAKO ARTOMORO | Second sighting in residential/warung row; “...DAY” graffiti and distant Mas Budi directional banner. | REPEAT_OBSERVATION / VISUAL_PARTIAL. |
+| Pangkas Rambut Fajar | Pin in kiosk row; visible sign reads “PANGKAS RAMBUT SARUT”; distant “MIE AYAM BAKSO ES CAMPUR” sign anchors row. | SIGNAGE_NAME_CONFLICT; possible co-location or pin offset, not typo match. |
+| Rizki motor | Pin at glass-door ruko with parked motorcycles; no Rizki sign. EAST GINZA and mie-ayam/bakso signs in distance; road-work activity reported. | VISUAL_PARTIAL / MISMATCH_CANDIDATE. |
+| Sidomuncul | Reported 5.0 (1); yellow “SIDOMUNCUL” board reportedly visible at pin; card category not shown. Kiosk reportedly displays bird cages, tables and sacks. | SIGNAGE_MATCH_REPORTED; MISSING_CATEGORY. |
+| Haji Sanusih Salon | Reported Beauty Salon; pin in row with “GYPSUM” sign and no salon sign; green-domed mosque nearby. | VISUAL_MISMATCH_CANDIDATE / RESIDENTIAL_OR_HIDDEN_PREMISES_POSSIBLE. |
+| Jaya Mandiri | Reported Motorcycle Repair Shop; pin near “GYPSUM” and “SERO MASAKAN PADANG” signs, no workshop sign. | VISUAL_MISMATCH_CANDIDATE; generic-name collision with UD Eka Jaya Mandiri (Rambutan) and Restu Jaya Mandiri (Tambun). |
+| Toko Gypsum | Pin reportedly in front of “SERO MASAKAN PADANG” food frontage; separate blue “GYPSUM” board stands to right without corresponding pin. “J. Botol” / Gg. Botol text appears in frame. | CROSS_FACADE_MISMATCH_CANDIDATE. |
+| Martabak Kembar 97 | Reported 5.0 (2), card category “Soup kitchen”; thumbnail reportedly shows bowl/food container consistent with martabak. Green-domed mosque in distance. | CATEGORY_MISMATCH_REPORTED; F&B category error. |
+| Bakso Pakde Pisangan | Pin in same reported row as Martabak Kembar 97; “KEAPA PERI…” sign appears in both frames. | VISUAL_PARTIAL. |
+| Saban Seru Restaurant | Pin in row with “SERO MASAKAN PADANG” sign; Gg. Botol text reportedly visible. | SIGNAGE_NAME_CONFLICT / COLOCATION_CANDIDATE; relation to Toko Gypsum unresolved. |
+| Toko Jayanti | Pin in row with “WARUNG ALAN” banner, iced-tea cart, road-work materials and distant green-domed mosque; no Jayanti sign. | VISUAL_PARTIAL; aspirational-name collision candidate. |
+| Cahaya Berkah Auto | Pin at modern two-storey stone-clad residential carport with dark car; “BUBUR TIM SHAFIRA / BUBUR BAYI SEHAT” cart in front. Second angle reportedly repeats same scene; later card shows Car dealer. | TWO_ANGLE_CROSS_CATEGORY_MISMATCH; metadata is internally consistent but frontage does not support automotive premises. |
+| Asli Cah Njeporo | Pin in green kiosk row with TOYO aquarium box, parked motorcycle and graffiti “@=RMJ42”; no matching business sign. | VISUAL_PARTIAL; non-text graffiti anchor. |
+| NASI GORENG MASSE | Reported 5.0 (1), opens 16:00; same kiosk row and graffiti/TOYO scene as Asli Cah Njeporo; several pins reportedly overlap. | VISUAL_PARTIAL / MENU_NAME_COLLISION_CANDIDATE. |
+| Pendopo desa satria mekar | Pin reportedly hidden behind red B-LOG truck parked in front of Alfamart. Truck markings “H032 / 021-8082 1778 / B-LOG.CO.ID” are vehicle text, not geolocation anchor. | OCCLUDED_BY_MOVING_OBJECT; occlusion is not proof of wrong pin. |
+| bekasi fashionshop / bekasifashionshop | Fashion listing pin reportedly at yellow bakery frontage (“BELI 1 GRATIS … ELUD D BAKERY”), balloons and Alfamidi flag; second angle reportedly confirms same frontage. | TWO_ANGLE_CROSS_CATEGORY_MISMATCH. Preserve spelling variants until source-card comparison. |
+| BAROKAH TEHNIK 2 | Electronics Store listing pin at dark rolling-door unit near yellow Soto banner row; no electronics sign. “Barokah” generic/aspirational, “TEHNIK” spelling retained, “2” may indicate branch. | VISUAL_MISMATCH; GENERIC_NAME_COLLISION; NONSTANDARD_SPELLING. |
+| Warung Nasi Bu Dewi | Pin at green kiosk/cart with “SEBLAK PRASMAN” banner and red menu board. | VISUAL_PARTIAL; multi-function kiosk possible, not established. |
+| Asli Cah Njeporo | Further sighting in same reported row as Bu Dewi, Seblak cart, TOYO box and stone-clad house. | REPEAT_OBSERVATION; no matching sign. |
+| Yang Sama Banyak Tapi Yang “Ini Beda” | Listing name is a full marketing sentence; pin at stone-clad house, no matching sign. | SLOGAN_NAME; retain exact wording. |
+| Soto Ayam Ceker Khas Lamongan | Further sighting; wide Jl. Raya Pisangan angle with “SOTO…LAMONGAN” sign, FRESH DETOX and WESTON GATEWAY banner advertising “EXIT TOL TELAGA ASIH”. | REPEAT_OBSERVATION; exit-toll text is a commercial/toponymic clue, not independent pin verification. |
+| Warung Mpo Leha Mekar | Reported 3.0 (1), category “Restaurant or cafe”; green kiosk with FRESH DETOX and sate-menu banners; second angle includes damaged dark-red van, HAYA banner and Metland advertising. | VISUAL_PARTIAL; combined category is ambiguous, not definite wrong category. |
+| Agen Beras Murah Rr Jaya Abadi | Rice Shop listing in same reported FRESH DETOX / sate-menu row; no matching rice-shop sign. | VISUAL_PARTIAL; MAXIMALIST_NAME and aspirational-name collision candidate. |
+| Warnas Putri Tunggal | Pin at frontage with Warung Madura banner and “RAMBUT” barber sign; no Warnas Putri Tunggal sign. | CROSS_CATEGORY_MISMATCH_CANDIDATE. |
+
+### 10.2 New working rules
+
+1. **Generic menu-name collision:** menu phrases such as “Nasi Goreng Gila Kambing” cannot serve as cross-corridor identity keys. Same wording is not evidence of the same business.
+2. **Generic aspirational-name collision:** words such as Barokah, Jaya, Mandiri, Abadi and Jayanti are weak identifiers and must not drive record merges.
+3. **Nonstandard spelling:** preserve source spelling (for example, “TEHNIK”) alongside any normalized search variant; never overwrite the source string.
+4. **Directional sign versus premises:** an arrow-bearing banner may direct customers to a business elsewhere. Treat it as DIRECTIONAL_SIGN, not automatically as premises frontage.
+5. **Signage/listing conflict:** different business names on a physical sign and nearby POI card create a co-location/offset hypothesis, not automatic duplication.
+6. **Shared sign / multiple listings:** two cards reportedly associated with one physical banner (Soto Ayam Ceker Khas Lamongan / Soto Ayam Lamongan Pak Kardi) create a strong SHARED_SIGNAGE_DUPLICATE_CANDIDATE; this does not establish legal identity or common ownership.
+7. **Moving-object occlusion:** use OCCLUDED when a vehicle blocks the apparent frontage. Do not classify as mismatch unless other evidence supports it.
+8. **Static vehicle landmark:** a reportedly parked/damaged van may help recognize a frame, but is weaker and more time-sensitive than a fixed building, road sign or street name.
+9. **Religious/retail/graffiti anchors:** mosque domes, Alfamart/Alfamidi signs, graffiti and gang names can help connect frames; none alone proves precise POI frontage.
+10. **Residential or mixed-use frontage:** a house or retail-looking facade does not prove that a home-based, education, salon or service listing is fabricated.
+11. **Metadata ambiguity:** “Restaurant or cafe” and missing category are distinct from a definite wrong category.
+12. **Rating/review metadata:** retain exact reported values, but do not infer business scale, authenticity or quality from review counts.
+
+### 10.3 Six-class working name taxonomy
+
+- Category-only: e.g. “Toko Kosmetik”.
+- Opaque short name: e.g. Bela, Cakra, Cai Ro.
+- Person / initials: e.g. novaliza, bang Regar, Pak “M”, Bu Dewi.
+- Maximalist stacked attributes: e.g. OTA 95, Antri Group, de'Lima.
+- Generic aspirational / collision-prone: e.g. Jaya Mandiri, Barokah.
+- Full-sentence slogan / marketing phrase: “Yang Sama Banyak Tapi Yang ‘Ini Beda’”.
+
+This is the user's proposed working taxonomy, not a claim that all naming forms have been exhausted.
+
+### 10.4 Three reported duplicate mechanisms
+
+- Typographic variant: CHCHAL CELL / ICHAL CELL — TYPO_DUPLICATE_CANDIDATE.
+- Brand versus company name: JJ Steamwash / CV Marom Multi Anugrah — SAME_PREMISES_DUPLICATE_CANDIDATE.
+- One physical banner associated with two listing cards: Soto Ayam Ceker Khas Lamongan / Soto Ayam Lamongan Pak Kardi — SHARED_SIGNAGE_DUPLICATE_CANDIDATE.
+
+The user's cumulative tally calls four cases “confirmed”; this index retains candidate-level labels where independent frame/card comparison has not been performed. Do not silently upgrade candidate status.
+
+### 10.5 Anchor and corridor updates
+
+Reported anchors now include Gg. Pandi, Gg. H. Jimin, Gg. Botol, green- and blue-domed mosques, graffiti “BONEK 19…” and “@=RMJ42”, Alfamart, Alfamidi, HAYA, WESTON GATEWAY / EXIT TOL TELAGA ASIH, and the printed street name Jl. Raya Mekar. The user interprets these observations as a longer Pisangan–Karang Satria–Mekar corridor. This remains a working geographic interpretation based on reported frames, not a verified connected route, parcel map or complete corridor inventory.
+
+Fixed anchors must be separated from temporary capture context: trucks, parked vehicles, tents, road-work activity and movable carts. A vehicle blocking a facade is an occlusion condition, not proof of a bad pin.
+
+### 10.6 Updated user-reported cumulative tally
+
+Latest user-reported working tally after the Mekar batch:
+
+| Indicator | User-reported value |
+|---|---:|
+| Named listings | approximately 170 |
+| Estimated unique listings/businesses | approximately 164 |
+| Address-only points | 3 |
+| Name-structure classes | 6 |
+| Duplicate mechanisms described | 3 |
+| Duplicate cases in user's working tally | 4 |
+| Wrong-category flags | 9 |
+| Mismatch / tangle flags | 8 |
+| Moving-object occlusion cases | 1 |
+| Opaque short-name cases | 3 |
+| Street/road anchors | 4 |
+| Gang anchors | 3 |
+| Graffiti anchors | 2 |
+| Toll-road advertising anchors | 2 |
+| Neutral rating example | 1 (3.0) |
+| Ambiguous combined-category example | 1 |
+| Dense clusters | 4 |
+| Corridor | #7 |
+
+These are reported estimates, not independently recomputed totals. Categories overlap. The unique-business count and duplicate status require record-level reconciliation against original screenshots/cards before final publication.
+
+### 10.7 Verification priorities
+
+1. Compare original source frames side by side for the three duplicate mechanisms and all second-sighting claims.
+2. Recover exact map-card URLs/IDs and pin coordinates before assigning stable POI identifiers or calculating proximity.
+3. Inspect the arrow on the Mas Budi banner and its direction relative to the pin and premises.
+4. Compare the Soto yellow banner, sign edges, poles and rooftop tank in both frames.
+5. Verify whether Gg. Pandi, Gg. H. Jimin and Gg. Botol are distinct gang mouths and their exact relation to the corridor.
+6. Separate fixed anchors from temporary context (trucks, parked vehicles, tents and road-work activity).
+7. Preserve POI spelling exactly as displayed; keep normalized search strings in separate fields.
+8. Reconcile cumulative tally and duplicate status against original screenshot/card records before final publication.
+
+**Supplemental repository status:** This section consolidates user-reported observations only. Original images have not been independently inspected in this update. No coordinates, stable POI IDs, legal-entity assertions or master CSV changes were made.
+
+**BLOON rule: GOBLOK BOLEH. NGARANG JANGAN.**
