@@ -1,3 +1,8 @@
+## Latest BLOON GSV intake and essay
+
+- [BLOON GSV: Pin Bukan Tempat, Bukti Bukan Vonis (2026-12-02)](essays/2026-12-02_bloon-gsv-pin-bukan-tempat-bukti-bukan-vonis.md) — draft essay on POI identity versus coordinate accuracy, translated institutional names, brand/distributor distinctions, duplicate versus co-located businesses, scene-text geolocation hierarchy, and frame-level deduplication. Based on user-supplied batch summaries; source URLs and original frames were not independently rechecked. Not published.
+- [Medan Timur / MMTC–Unimed and Rambutan–Ciracas intake (2026-12-02)](reports/2026-12-02-medan-east-mmtc-unimed-and-rambutan-cross-corridor-intake.md) — provisional intake of reported batches 10–16, including MMTC/Unimed and Rambutan observations, correction recommendations, frame-based deduplication, scene-text hierarchy, and unresolved source/tally limitations. No coordinates, stable POI IDs, or master CSV changes.
+
 # BLOON GSV Archaeology
 
 Forensic Street View survey of urban POIs, spatial continuity, metadata drift, and micro-economic patterns across Jakarta–Bekasi.
