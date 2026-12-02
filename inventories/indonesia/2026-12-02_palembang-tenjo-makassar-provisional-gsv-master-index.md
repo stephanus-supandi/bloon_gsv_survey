@@ -133,6 +133,67 @@ Reported imagery: March 2026, July 2026, and June 2024. Reported area: Pasar Man
 
 Makassar repeat controls: Pegadaian Unit Pasar Mandai 6855/6851; Warung Sidomampir 237 6857/6850; Bakso Mas Toyo June 2024 (6844) and July 2026 (6848) is a cross-epoch comparison candidate, not a verified change-detection pair. The 6843/6842 and 6841/6840/6839/6838/6837 scene groupings are based only on supplied descriptions; no route order or exact frontage is established.
 
+
+### Makassar continuation — Mandai / Sudiang / Jl. Poros Makassar–Maros / Jl. Perintis Kemerdekaan
+
+Reported imagery: March 2026 and July 2026. This continuation adds filenames not already listed above. Repeated _2 filenames are recorded as alternate supplied file variants where the descriptions duplicate an earlier capture.
+
+| Filename | Reported POI / visible text | Intake note |
+|---|---|---|
+| 1000136833.jpg | TOKO OLEH OLEH MANTAO PARE PERINTIS | March 2026; multi-storey commercial building with peaked/traditional-style gable canopy, partly readable MAN… / PARE lettering and glass doors; reported 4.3 rating, deli, closes 10 pm. |
+| 1000136832.jpg | Grosirnya Grosir | March 2026; yellow shuttered unit with taped/cordoned frontage beside the gable-canopy building; exact tenancy/frontage unresolved. |
+| 1000136831.jpg | SD Negeri Mandai | March 2026; wide Jl. Poros Makassar–Maros view beneath pedestrian overpass; green SMK DARUSSALAM MAKASSAR — PENERIMAAN MURID BARU 2026/2027 banner and WIKA BETON beam signage. |
+| 1000136830.jpg | SD Negeri Mandai | March 2026; closer overpass view, green/orange column bases, red/white perimeter wall and patterned minaret in background; candidate contextual repeat of 6831. |
+| 1000136829.jpg | Warkop 157 | March 2026; graffiti-marked concrete wall, black/white curb, trees and passing scooter. |
+| 1000136828.jpg | Masjid Nurul Yaqin | March 2026; mosque frontage/courtyard, green-striped paving, scooter, tan wall panels and tower/minaret; reported 4.5 rating. |
+| 1000136827.jpg | Toko Mekar Jaya | March 2026; Lion Parcel banners and gridded glass doors beside green corner wall of Masjid Nurul Yaqin. |
+| 1000136827_2.jpg | Toko Mekar Jaya | Alternate supplied filename variant; description duplicates 6827. Do not count as an independent observation without comparing original files. |
+| 1000136826.jpg | Masjid Nurul Yaqin | March 2026; wider Jl. Poros Makassar–Maros view of mosque frontage, green-striped apron and diamond-patterned dome/minaret. |
+| 1000136826_2.jpg | Masjid Nurul Yaqin | Alternate supplied filename variant; description duplicates 6826. |
+| 1000136825.jpg | Salon Inna | March 2026; yellow upper facade, red KANTOR HUKUM sign below, overhead billboard structure and heavy traffic; reported 4.0 rating, hair salon, closes 6 pm. |
+| 1000136825_2.jpg | Salon Inna | Alternate supplied filename variant; description duplicates 6825. |
+| 1000136824.jpg | Wirajati Tours & Travel | March 2026; light-blue/grey gated storefront beside yellow upper wall and KANTOR HUKUM sign; reported 4.7 rating, tour agency, closes 5 pm. |
+| 1000136824_2.jpg | Wirajati Tours & Travel | Alternate supplied filename variant; description duplicates 6824. |
+| 1000136823.jpg | Nawrah Travel | March 2026; white metal gate before blue two-storey building; black MPV and person in high-visibility vest beside open door. |
+| 1000136822.jpg | Jl. Perintis Kemerdekaan | July 2026; Alfamart storefront, parked scooters/cars and curved blue upper structure behind; street-context observation, not a POI identity claim. |
+| 1000136821.jpg | Wisma Zafeera | July 2026; covered forecourt with parked cars, multi-storey building, billboard and Alfamart sign further along. |
+| 1000136820.jpg | Rahman Phone — Service HP Android & iPhone Sudiang Mandai | July 2026; roadside stalls, motorcycles, CELL sign, colorful umbrella and partly readable SK… banner; POI pin placement needs frame review. |
+| 1000136820_2.jpg | Rahman Phone — Service HP Android & iPhone Sudiang Mandai | Alternate supplied filename variant; description duplicates 6820; reported 5.0 rating and 24-hour listing metadata. |
+| 1000136819.jpg | Adhy Cell | July 2026; same described Jl. Poros Baru–Makassar stretch with CELL sign, umbrella, parked motorcycles and VIVAN sign further left. |
+| 1000136819_2.jpg | Adhy Cell | Alternate supplied filename variant; description duplicates 6819. |
+| 1000136818.jpg | Kantor Pusat (Pool Bus) PO. Neo Trans | July 2026; Jl. Poros Makassar–Maros view, blue/white striped shuttered structure, silver MPV with Maxim decal and yellow car. |
+| 1000136818_2.jpg | Kantor Pusat (Pool Bus) PO. Neo Trans | Alternate supplied filename variant; description duplicates 6818. |
+| 1000136817.jpg | Ide Farma Apotek | July 2026; view beneath pedestrian overpass along Jl. Poros Baru–Makassar, black three-wheeler, yellow car, parked motorcycles and green DARUSSALAM sign behind stalls. |
+| 1000136816.jpg | ATM BRI | July 2026; same described Warkop Opale / Darussalam eatery frontage with lime-green car, light-blue chairs, parked motorcycles and overpass in upper-left distance; exact ATM frontage unresolved. |
+| 1000136815.jpg | Warkop Opale | July 2026; lime-green hatchback beside long eatery row, DARUSSALAM/menu banner, light-blue chairs and parked motorcycles. |
+| 1000136814.jpg | Fast Food Restaurant | July 2026; wider corridor view with pedestrian overpass in distance, yellow car, scooter and Bangor stall on right; reported 5.0 rating. |
+| 1000136813.jpg | C.O.D GADGET STORE | July 2026; Jl. Poros Makassar–Maros view with yellow car, passing scooter, Bangor stall and purple-accented shopfront; reported Maps category “Barber shop”, category/sign mismatch candidate. |
+| 1000136812.jpg | Warkop Nabila | July 2026; same spot as Bangor stall/white multi-storey building and blue drums; reported 3.8 rating, coffee shop. |
+| 1000136811.jpg | Burger Bangor Mandai | July 2026; roadside structure beside white multi-storey building, blue drums/containers near utility pole, BANGOR sign and overhead glare. |
+| 1000136805.jpg | SAHABAT BARBERSHOP | July 2026; opposite-direction view with white pickup, passing red scooter and partly readable red/white …CELL / …SEMBAKO sign. |
+| 1000136804.jpg | Casanova Distro | July 2026; closer view of CASANOVA DISTRO sign above dark gate, white MPV with DRIVER SLOW windshield banner and red scooter. |
+| 1000136803.jpg | Casanova Distro | March 2026; across median/guardrail with black/white curbs, white/yellow two-storey house behind low roadside stalls, scooter and pedestrian with umbrella. Cross-epoch candidate comparison with 6804; viewpoint/direction differs. |
+| 1000136802.jpg | Apotek Pattene | March 2026; shop-row perspective, reported 3.6 rating, pharmacy, closes 10 pm. |
+| 1000136801.jpg | Toko Surya | March 2026; Jl. Perintis Kemerdekaan commercial row beyond BeePetmart/Yadi Motor; reported store listing, open until midnight. |
+| 1000136800.jpg | Yadi Motor | March 2026; pin between orange BeePetmart storefront/cages and motorcycle shop/parking area with white scooter and yellow barricade. |
+| 1000136799.jpg | BeePetmart Petshop Mandai | March 2026; wider Jl. Perintis Kemerdekaan view past PT Dinar Mitra Pratama toward pedestrian overpass. |
+| 1000136798.jpg | Adi Rak Minimarket Makassar | March 2026; same block view as PT Dinar Mitra Pratama; reported 3.8 rating, Maps category “Shelving store”, closes 5 pm. |
+| 1000136797.jpg | PT. Dinar Mitra Pratama | March 2026; shop row with partly readable purple MON… ANGER sign, parked scooters under awning and small yellow MONEY… sign next door. |
+| 1000136796.jpg | Kedai Kopi 471 | March 2026; Jl. Perintis Kemerdekaan, purple sign/frame, yellow/red booth, pedestrians and red truck further ahead. |
+| 1000136795.jpg | Al-Furqan | March 2026; black/red LA BOLD pole sign, yellow/red booth/cart, TOKO ASMAENI further left and black/white curb. |
+| 1000136794.jpg | Toko Hasnawati | March 2026; Jl. Poros Makassar–Maros, bananas/fruit displayed and white pickup in lane; reported 1.0 rating, convenience store, closes 10 pm. |
+| 1000136793.jpg | Toko Sinar Resky | March 2026; same described view as 6794 with pin shifted beside banana stall and white pickup; possible nearby listing/pin conflict, not resolved. |
+| 1000136792.jpg | Coto Paraikatte | July 2026; corridor view toward the POI amid traffic and roadside shops; compare with March 2026 observation 6839 only after frame review. |
+| 1000136791.jpg | Rm. Restu Bunda 2 Mandai | July 2026; corridor view with parked cars, red motorcycle and shopfronts/water gallons; candidate cross-epoch/context comparison with March 2026 6841. |
+| 1000136790.jpg | Matia | July 2026; bright-green Alpukat stall, passing red motorcycle and LA pole/shop row; candidate related view to 6842/6843, not automatically same pin. |
+| 1000136789.jpg | TOKO INDAH | July 2026; same described street stretch with pin on grocery-store listing among shops and parked vehicles. |
+| 1000136788.jpg | Toko Dandi Cell | July 2026; kiosk row beside TOKO A3J MANDIRI / KIOS A3J MANDIRI; reported 5.0 rating, cell phone store. |
+| 1000136787.jpg | Lesehan Prasmanan | July 2026; wider view of same kiosk block, green-fronted stall, parked scooters and white car. |
+| 1000136786.jpg | DANDHY CELL | July 2026; kiosk row with water gallons, LPG canisters, hanging cloth/laundry and tall palm/coconut tree. |
+
+Makassar continuation repeat controls: the supplied _2 variants for 6818/6819/6820 and 6824/6825/6826/6827 duplicate descriptions already indexed under the base filenames; retain as filename variants, not additional unique POIs. Masjid Nurul Yaqin 6828/6826 are distinct described views of one named mosque listing candidate. SD Negeri Mandai 6831/6830 are wide/close contextual views. Casanova Distro 6803 (March) and 6804 (July) are a cross-epoch candidate pair with different stated viewpoints. Toko Hasnawati 6794 and Toko Sinar Resky 6793 share a described scene with shifted pin labels; do not resolve the listing conflict without frame comparison. July 2026 observations 6790/6791/6792 are possible corridor comparisons to earlier indexed Matia/Restu Bunda 2/Coto Paraikatte records, not proof of exact same frontage or camera position.
+
+
 ## D. Separate geographic outlier — Citra Maja City
 
 | Filename | Reported POI / visible text | Intake note |
