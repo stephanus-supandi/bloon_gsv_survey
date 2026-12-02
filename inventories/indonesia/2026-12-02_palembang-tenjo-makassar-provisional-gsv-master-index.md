@@ -194,6 +194,27 @@ Reported imagery: March 2026 and July 2026. This continuation adds filenames not
 Makassar continuation repeat controls: the supplied _2 variants for 6818/6819/6820 and 6824/6825/6826/6827 duplicate descriptions already indexed under the base filenames; retain as filename variants, not additional unique POIs. Masjid Nurul Yaqin 6828/6826 are distinct described views of one named mosque listing candidate. SD Negeri Mandai 6831/6830 are wide/close contextual views. Casanova Distro 6803 (March) and 6804 (July) are a cross-epoch candidate pair with different stated viewpoints. Toko Hasnawati 6794 and Toko Sinar Resky 6793 share a described scene with shifted pin labels; do not resolve the listing conflict without frame comparison. July 2026 observations 6790/6791/6792 are possible corridor comparisons to earlier indexed Matia/Restu Bunda 2/Coto Paraikatte records, not proof of exact same frontage or camera position.
 
 
+
+#### Additional supplied filename variants — repeat captures
+
+These filenames were supplied in a later batch with descriptions matching already indexed July/March 2026 observations. They are retained for file-level provenance, not counted as new sites or independent observations.
+
+| Filename | Reported POI | Intake note |
+|---|---|---|
+| 1000136815_2.jpg | Warkop Opale | July 2026; duplicate description of 1000136815.jpg: lime-green hatchback, DARUSSALAM/menu banner, light-blue chairs and parked motorcycles. |
+| 1000136816_2.jpg | ATM BRI | July 2026; duplicate description of 1000136816.jpg: Warkop Opale/Darussalam frontage, lime-green car, chairs, motorcycles and overpass. |
+| 1000136818_3.jpg | Kantor Pusat (Pool Bus) PO. Neo Trans | July 2026; duplicate description of 1000136818.jpg and 1000136818_2.jpg: silver MPV with Maxim decal, scooter and blue/white shuttered structure. |
+| 1000136817_2.jpg | Ide Farma Apotek | July 2026; duplicate description of 1000136817.jpg: underpass, black three-wheeler, yellow car, motorcycles and DARUSSALAM sign. |
+| 1000136819_3.jpg | Adhy Cell | July 2026; duplicate description of 1000136819.jpg and 1000136819_2.jpg: CELL sign, umbrella, motorcycles, SK… banner and VIVAN sign. |
+| 1000136820_3.jpg | Rahman Phone — Service HP Android & iPhone Sudiang Mandai | July 2026; duplicate description of 1000136820.jpg and 1000136820_2.jpg: CELL stall, umbrella and parked motorcycles; pin on Rahman Phone. |
+| 1000136821_2.jpg | Wisma Zafeera | July 2026; duplicate description of 1000136821.jpg: covered forecourt, parked cars, multi-storey building, billboard and Alfamart sign. |
+| 1000136822_2.jpg | Jl. Perintis Kemerdekaan | July 2026; duplicate description of 1000136822.jpg: Alfamart fascia, parked scooters/cars and curved blue upper structure. |
+| 1000136823_2.jpg | Nawrah Travel | March 2026; duplicate description of 1000136823.jpg: white gate, blue two-storey building, black MPV and person in high-visibility vest. |
+| 1000136824_3.jpg | Wirajati Tours & Travel | March 2026; duplicate description of 1000136824.jpg and 1000136824_2.jpg: light-blue/grey gated storefront beside yellow upper wall and red KANTOR HUKUM sign. |
+
+Repeat-control update: the _2/_3 files above add filename variants only. No new unique POI or independent camera observation is inferred from the repeated descriptions. Original image comparison is still required to determine whether the files are byte-identical, alternate crops, or separate captures from the same viewpoint.
+
+
 ## D. Separate geographic outlier — Citra Maja City
 
 | Filename | Reported POI / visible text | Intake note |
