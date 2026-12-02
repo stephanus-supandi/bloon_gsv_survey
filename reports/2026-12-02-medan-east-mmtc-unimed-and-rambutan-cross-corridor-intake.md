@@ -222,3 +222,66 @@ The original screenshots/frames were not independently inspected in this reposit
 **Repository action:** intake and methodology documentation only. No master CSV, coordinates, stable POI IDs, or verified ownership relationships were changed.
 
 **BLOON rule: GOBLOK BOLEH. NGARANG JANGAN.**
+
+
+## Additional Street View intake — December 2, 2026
+
+This section adds user-supplied frame descriptions received after the initial report. Filenames and imagery dates are preserved as reported. No original image binaries were independently inspected during this GitHub update.
+
+### Geographic assignment unresolved — Patria Jaya / Jl. Jaya Wijaya / Jl. Al-Ihsan
+
+The city/administrative location of this group was not supplied in the descriptions. It is intentionally not assigned to Medan or another city.
+
+| Filename | Reported POI / visible text | Reported imagery | Intake note |
+|---|---|---|---|
+| 1000136783.jpg | 143 Patria Jaya 9 | Sep 2015 | Residential frontage with tiled roof, dark metal fence, stone-accented pillars and banner “MENERIMA LES PRIVATE PIANO & BIOLA (MISS JEAN...)”. |
+| 1000136782.jpg | 145 Jl. Jaya Wijaya | Nov 2022 | Street corner, yellow arched perimeter wall, small rusted hatch and frangipani/plumeria tree; blurred area reported upper-left. |
+| 1000136781.jpg | 34 Jl. Jaya Wijaya | Feb 2025 | White single-storey house behind black gate; yellow “DISEWAKAN” banner and phone number reported. |
+| 1000136780.jpg | MASJID HIDAYATULLAH | Feb 2025 | Green arched entrance and ornate gate; courtyard cones, patterned dome and minaret. |
+| 1000136779.jpg | Raja Grosir Telur & Beras | Feb 2025 | Shopfront with snack/cracker bags, AC, produce/supplies and scooters; “KURSUS KOMPUTER / LKP...” sign to right. |
+| 1000136778.jpg | Musala Darul Firman Mulia | Feb 2025 | Same described shopfront scene as 6779, pin shifted toward musala beside LKP banner; candidate POI/scene mismatch or shared-view case, not a separate verified frontage. |
+| 1000136777.jpg | Raja Grosir Telur & Beras | Feb 2025 | View down narrow Jl. Al-Ihsan with houses, green/peach facades, green gates and graffiti-marked white wall. |
+| 1000136776.jpg | IBNU SUHADY | Dec 2025 | Close-up of grey plaster/concrete wall; pin label reported as Corporate office. Scene does not independently identify an office entrance or entity. |
+
+### Medan Timur / MMTC–Unimed and nearby Medan locations
+
+| Filename | Reported POI / visible text | Reported imagery | Intake note |
+|---|---|---|---|
+| 1000136775.jpg | North Sumatra / MMTC WAREHOUSE 2 | Jul 2026 | Guardhouse/gate with “MMTC WAREHOUSE 2” canopy, white booth, planters and commercial/warehouse lane. “North Sumatra” is retained as reported map label, not treated as a specific POI name. |
+| 1000136774.jpg | GREENTECH ELECTRIK MOTOBIKE MEDAN | Jul 2026 | Green/white corner unit with shutters and “DISEWAKAN” sign; MMTC archway partly visible. Rental sign and business pin are not proof of current tenancy/status. |
+| 1000136773.jpg | CV Toma Baru | Jul 2026 | Multi-storey terracotta/white commercial-warehouse block with parked vehicles. |
+| 1000136772.jpg | Hwmax Aluminium Composite Panel | Jul 2026 | Same described terracotta/white block, vehicles and green container; preserve as another pin/label observation, not automatically a separate site. |
+| 1000136771.jpg | PT SREE INTERNATIONAL INDONESIA (Medan Office) | Jul 2026 | Green container with scrap/pipes, person on scooter and partly readable upper sign; reported listing metadata 5.0, industrial chemicals wholesaler, closes 6 pm. |
+| 1000136770.jpg | PT. STARCOSMOS | Jul 2026 | Multi-storey block with Midea, Cosmos, Winngas and Aiwa advertising; enclosed truck and motorcycles. Brand signage does not by itself identify the legal tenant/operator. |
+| 1000136769.jpg | Bellia Beauty Ladies Salon & Spa | Jul 2026 | Shop row with logistics/courier signage, blue cart, scooters and “3.000” sign; salon identity/frontage unresolved. |
+| 1000136768.jpg | KANTOR POS SIMPANG UNIMED | Jul 2026 | Same described shop row as 6769, pin shifted between J&T Express and J&T Cargo; candidate pin/scene mismatch or multi-tenant frontage. |
+| 1000136767.jpg | Bellia Beauty Ladies Salon & Spa | Jul 2026 | Utility pole “BB 59” and “KOST WANITA MUSLIM — JL. PUKAT 2 NO.13 MDN” sign looking down street; reported listing category beauty salon. |
+| 1000136766.jpg | Warkop Anugerah “novaliza” | Jul 2026 | Wide paved forecourt with plastic chairs, motorcycles and “ANUGERAH” banner; cream multi-storey building with rounded corner turret. |
+| 1000136765.jpg | Warkop Kita Kita | Jul 2026 | Multi-storey shophouse row, dark SUV, food carts and red/orange bus further ahead. |
+| 1000136764.jpg | Warkop Anugerah “novaliza” | Jul 2026 | Closer/angled view of the Anugerah forecourt; candidate alternate view of 6766, pending original-frame comparison. |
+| 1000136758.jpg | Jl. Ps. 7 / VIZTA GYM signage | Jul 2026 | Multi-storey commercial building with VIZTA GYM sign, red corner stripe, transformer/poles and parked vehicles. |
+| 1000136757.jpg | Public Islamic Middle School 2 / MTsN 2 MEDAN | Jul 2026 | School entrance with Ministry of Religious Affairs and “ZONA INTEGRITAS” signage; translated POI name retained as reported metadata. |
+| 1000136756.jpg | Achmad Tahir Hotel | Jul 2026 | Low blue-walled/corrugated-roof structure in front of a tall screened building; reported hotel POI and 4.4 rating. Potential pin-to-facility offset remains unresolved. |
+
+### Rambutan / Ciracas / SMPN 188 corridor — Jakarta
+
+| Filename | Reported POI / visible text | Reported imagery | Intake note |
+|---|---|---|---|
+| 1000136755.jpg | UD Eka Jaya Mandiri | Aug 2026 | Blue van, rider by blue gate, yellow ARIMBI bus and red/orange vehicle; candidate repeat/context of previously recorded business, compare with 1000136755 references in original inventory before deduplication. |
+| 1000136754.jpg | UD Sinar Jaya Logam | Aug 2026 | Same described street scene as 6755 with pin shifted beside van/bus; retain as distinct POI candidate, not a duplicate of UD Eka Jaya Mandiri. |
+| 1000136753.jpg | RM Duta Minang Rambutan | Aug 2026 | Green ground floor, arched blue shutters, “MUSOLAH” sign, Gojek rider and white SUV; facade/pin correspondence remains unresolved. |
+| 1000136752.jpg | UD Sinar Jaya Logam | Aug 2026 | Close view of orange “40” angkot/minibus, graffiti-marked wall and pitched-roof building; context frame, not standalone confirmation of business frontage. |
+| 1000136751.jpg | Junior High School State 188 of Jakarta / SMP NEGERI 188 Jakarta | Feb 2025 | Narrow lane with yellow storefront, scooters, partly readable “...AMORELLA...” sign and multi-storey facade; reported school POI label may be offset from school entrance. |
+| 1000136750.jpg | Warkop Pak Kumis | Feb 2025 | Narrow street bend, retaining wall and green-fronted shopfront ahead; pin/frontage needs review. |
+| 1000136749.jpg | PT. CATUR PILAR MITRA SINERGI | Feb 2025 | Jl. TB Simatupang / Gg. SMP 188 context, red-topped cylindrical tank/tower, weathered banner/graffiti and food banner. |
+
+### Repeat and conflict controls
+
+- 1000136779 / 1000136778 describe one apparent shopfront scene with different POI pins. Preserve both labels and the shared-view relationship; do not count as two independently confirmed frontages.
+- 1000136769 / 1000136768 likewise describe one shop row with shifted pins. Do not infer that the salon and post office occupy the same exact unit.
+- 1000136766 / 1000136764 are candidate alternate views of Warkop Anugerah; original frames are required for deduplication.
+- 1000136755 and 1000136754 share a described road scene but represent separate POI labels; retain UD Eka Jaya Mandiri and UD Sinar Jaya Logam separately.
+- 1000136752 is a contextual view associated by the supplied description with the Sinar Jaya Logam sequence; it does not independently verify the pin or business identity.
+- The 1000136783–1000136776 group has no confirmed city assignment and must remain geographically unassigned until an independent location anchor is supplied.
+- No imagery in this intake establishes historical events, institutional affiliations, ownership, or route continuity.
+
