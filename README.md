@@ -1,4 +1,5 @@
 ## Latest BLOON GSV intake and essay
+- [Tambun Utara — Jl. Raya Pisangan / Jl. Karang Satria provisional master index (2026-12-02)](inventories/indonesia/2026-12-02_tambun-utara-pisangan-karang-satria-provisional-master-index.md) — consolidates reported February 2026 POI cards, storefront/sign observations, ratings/hours, candidate duplicates, pin tangles, category mismatches, micro-clusters, and uncertainty controls for Corridor #7. Original screenshots and bracket-token source URLs were not independently rechecked; no coordinates, stable POI IDs, or legacy master CSV changes.
 - [Palembang, Tenjo–Cilejet and Makassar Sudiang — provisional GSV master index (2026-12-02)](inventories/indonesia/2026-12-02_palembang-tenjo-makassar-provisional-gsv-master-index.md) — consolidates user-described filenames, POI labels, scene notes, reported imagery epochs, and repeat-frame candidates across Bukit Lama, Batok/Cilejet, and Sudiang/Pasar Mandai; keeps Citra Maja and the 1998 editorial illustration separate. Original frames were not independently inspected; no coordinates, verified POI identities, route continuity, or historical/institutional links are asserted.
 
 
