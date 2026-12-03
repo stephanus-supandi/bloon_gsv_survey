@@ -3,7 +3,7 @@
 **Status:** PROVISIONAL INTAKE — based on user-provided written summaries of Google Street View screenshots and place panels.  
 **Intake date:** 2026-12-03  
 **Cumulative user-reported screenshot tally:** 292  
-**Range in this file:** 132 observations, #161–#292.
+**Range in this file:** 132 screenshot sequence numbers, #161–#292. The screenshot count is not a count of unique businesses or POIs.
 
 ## 1. Scope and provenance
 
@@ -40,7 +40,7 @@ All entries below are reported from the user's May 2025 summaries, except where 
 | 177 | Keniati Paulus Dr | March 2023 imagery reported for this frame group; name retained as supplied, identity not inferred. |
 | 178 | ATM BNI KK Grogol | March 2023 imagery reported for this frame group. |
 | 179 | Pempek Garuda Putra Asli | May 2025; listing/pin observed near the produce-stall scene described in the batch. |
-| 180 | Pempek Garuda Putra Asli / related view | The user's batch summary describes #171–#180 as including the above sequence; preserve source numbering and verify exact per-frame mapping from originals before assigning finer scene details. |
+| 180 | Not individually specified in the supplied batch summary | The summary confirms a 10-frame batch but does not provide a distinct label for this final frame; do not infer one. |
 | 181 | Soto Bang Obi | May 2025; repeated corridor observation. |
 | 182 | Pahala Express Delivery | May 2025; repeated corridor observation. |
 | 183 | JOJO SNACK | May 2025; Muwardi / Rawa Bahagia corridor. |
@@ -199,18 +199,15 @@ May 2025 except #275–#277, which are reported as September 2024.
 
 ### 2.6 Central Jakarta — Sarinah / Menteng / Thamrin — #281–#292
 
-The user supplied a 12-screenshot sequence described as 6:37–6:39 on the phone clock. The phone clock is not an imagery timestamp. The batch is described as mainly May 2025 with two April 2021 views from the Sarinah renovation period. Exact per-image number-to-place mapping was not supplied for all 12 frames; the sequence below preserves the stated route and entities without inventing a more granular assignment.
+The user supplied a 12-screenshot sequence described as 6:37–6:39 on the phone clock. The phone clock is not a Street View capture timestamp. The batch is described as mainly May 2025, with two April 2021 archival views from the Sarinah renovation period. The user gave a route and a set of places, but did not provide a reliable one-to-one mapping from each of the 12 screenshot numbers to each named place. Therefore this section records the batch as a whole and does not invent per-image indices.
 
-| Range / sequence | Reported pin / place | User-reported scene, panel or working note |
-|---|---|---|
-| #281–#282 (approx.; exact split not supplied) | Sarinah | Shopping mall listing, reported 4.7 stars / 13,133 reviews / open until 22:00. Titik Temu Cafe and Ramen 38 listed inside. |
-| April 2021 archival views within #281–#292 | Sarinah renovation / Donat Sarinah / Bank Capital | Hoarding around construction site; Donat Sarinah and Bank Capital marked nearby. Renovation sign reportedly names Wika Realty and Ciriajasa CM. Do not assume exact screenshot indices within the 12 without original files. |
-| #283–#286 (approx.; exact split not supplied) | Mo Tahu Aja! Sarinah Thamrin; ZAP Premiere Menteng; FTL Gym Menteng; Di Bawah Pohon Barber & Shop Menteng | Route continues through Sarinah / Jl. Sumatera / Jl. K.H. Agus Salim / Jl. Gereja Theresia. Barber listing reportedly 4.8 stars / 2,159 reviews / Rp140–200K. Mo Tahu Aja! reportedly 2.3 stars / 27 reviews. |
-| #287–#289 (approx.; exact split not supplied) | Perum Jasa Tirta II; Greyhound Cafe Menteng; Pol Subsektor Metro Sarinah | Institutional / commercial stretch. Jasa Tirta II reported as water-utility office, 4.5 stars / 56 reviews; Greyhound Cafe and police substation also reported. |
-| #290–#292 (approx.; exact split not supplied) | D'Crepes Sarinah; Bawaslu Republik Indonesia | Return to Sarinah: D'Crepes beside Limego kiosk and a large Walls cow figure; Bawaslu opposite with TransJakarta buses on busway. |
+**Reported route and place set (within #281–#292):**
+- **Sarinah / renovation-era context:** Sarinah shopping mall listing (reported 4.7 stars / 13,133 reviews / open until 22:00); Titik Temu Cafe and Ramen 38 listed inside. Two April 2021 shots reportedly show construction hoarding, with Donat Sarinah and Bank Capital marked nearby. Renovation sign reportedly names Wika Realty and Ciriajasa CM.
+- **Menteng edge:** Mo Tahu Aja! Sarinah Thamrin (tofu restaurant; reported 2.3 stars / 27 reviews); ZAP Premiere Menteng on Jl. Sumatera; FTL Gym Menteng on Jl. K.H. Agus Salim; Di Bawah Pohon Barber & Shop Menteng on Jl. Gereja Theresia (reported 4.8 stars / 2,159 reviews / Rp140–200K).
+- **Institutional / commercial stretch:** Perum Jasa Tirta II (water-utility office; reported 4.5 stars / 56 reviews), Greyhound Cafe Menteng, and Pol Subsektor Metro Sarinah.
+- **Return toward Sarinah:** D'Crepes Sarinah beside Limego kiosk and a large Walls cow figure; Bawaslu Republik Indonesia opposite, with TransJakarta buses on the busway.
 
-**Important count note:** The user explicitly identifies this as a 12-screenshot batch and cumulative tally 292. The approximate subranges above are only organizational placeholders to keep the route readable; they are not verified per-screenshot assignments. The two April 2021 archival shots are within the described 12-shot sequence but their exact numbers are unknown.
-
+**Mapping limitation:** The sequence contains 12 screenshots, but the supplied narrative does not specify which exact screenshot number corresponds to each individual place or which two exact numbers are the April 2021 archival views. Keep all sub-index assignments UNKNOWN until original screenshots are inspected.
 ## 3. Reported repeat-frame / pin-label / metadata anomalies
 
 | ID | Observation(s) | Reported issue | Working classification | Not established |
@@ -262,10 +259,10 @@ The user supplied a 12-screenshot sequence described as 6:37–6:39 on the phone
 
 ## 6. Current status
 
-- User-reported screenshot observations indexed in this file: **132** (#161–#292).
+- User-reported screenshot sequence numbers covered in this file: **132** (#161–#292); not a count of unique POIs.
 - Cumulative user-reported screenshot tally after this intake: **292**.
 - Original screenshot binaries independently inspected for this update: **NO**.
-- Exact one-to-one screenshot mapping for all #161–#292 rows: **PARTIAL**; source summaries sometimes group details by batch rather than by individual frame.
+- Exact one-to-one screenshot mapping for all #161–#292 rows: **PARTIAL**; some batch summaries do not identify a distinct POI for every frame, and the #281–#292 Sarinah sequence is recorded at batch level.
 - Coordinates / stable POI IDs / site IDs created: **NO**.
 - Exact POI identity, frontage, occupancy, ownership, tenancy, or institutional relationships independently verified: **NO**.
 - Legacy `BLOON_MAP_Taman_Galaxy_master.csv` changed: **NO**.
