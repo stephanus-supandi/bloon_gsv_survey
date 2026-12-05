@@ -217,3 +217,10 @@ Working research dataset. Future additions should preserve provenance and uncert
 
 **BLOON GSV Archaeology — Jakarta–Bekasi Survey Log, 2026.**  
 Repository: `stephanus-supandi/bloon_gsv_survey`
+
+## Cross-area master indexes
+
+- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 171 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
+- [Recent frame-level observation register](indexes/recent_observation_register.csv) — 55 user-described frame observations plus 12 user-reported duplicate file aliases from the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake.
+- [Index methodology and caveats](indexes/README.md).
+- [2026-12-06 cross-area intake note](field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md).
