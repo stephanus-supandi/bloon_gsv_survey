@@ -3,18 +3,19 @@
 This folder contains two spreadsheet-compatible CSV files:
 
 - `master_source_index.csv`: repository source-document catalogue. It indexes paths and document classes, not the POIs inside every document. Existing source documents were not all re-parsed during this build.
-- `recent_observation_register.csv`: frame-level register for the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake, including 55 user-described frame observations and 12 user-reported duplicate file aliases.
+- `recent_observation_register.csv`: frame-level register. The 2026-12-06 update appends 22 Cardiff / Grangetown frame observations and 8 user-reported duplicate aliases to the existing register. Aliases count as zero new scene observations.
 
 ## Counting and evidence rules
 
 - A row in the observation register is a frame observation or a duplicate-file alias, not a verified unique business/POI.
 - Repeated names remain separate frame observations until original-frame comparison and spatial evidence support a merge.
-- Duplicate aliases count as zero new scene observations; this intake's duplicate claims were user-reported and not hash/pixel verified.
+- Duplicate aliases count as zero new scene observations; duplicate claims are user-reported and not hash/pixel verified unless explicitly stated otherwise.
 - Pin/listing labels, visible signs, addresses, categories, and physical scene descriptions remain separate evidence types.
-- All new observations are `USER_DESCRIBED_NOT_VISUALLY_VERIFIED`.
+- New observations are `USER_DESCRIBED_NOT_VISUALLY_VERIFIED`.
 - No coordinates, place IDs, stable POI IDs, ownership, tenancy, or current-operation claims are invented.
 - The Taman Galaxy master CSV and survey_log.csv remain unchanged.
 
-## Latest source note
+## Latest source notes
 
-[field note](../field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md)
+- [Cainta / Anaheim Hills / Cardiff cross-area intake](../field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md)
+- [Grangetown, Cardiff — Clare Road / Stafford Road / Cornwall Street follow-up](../field-notes/international/2026-12-06_grangetown-cardiff-clare-stafford-cornwall-followup-intake.md)
