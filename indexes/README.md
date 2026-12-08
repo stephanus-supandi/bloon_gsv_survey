@@ -16,6 +16,7 @@ This folder contains two spreadsheet-compatible CSV files:
 - The Taman Galaxy master CSV and survey_log.csv remain unchanged.
 
 ## Latest source notes
+- [Jakarta Selatan — Jl. Lenteng Agung Raya / Gg. H. Shibi GSV follow-up (2026-12-08)](../field-notes/indonesia/2026-12-08_jakarta-lenteng-agung-h-shibi-gsv-followup.md) — ten user-described August 2026 screenshot observations; WARUNG AKBAR and UD. MITRA JAYA KUSEN retained as repeat candidates pending original-frame comparison, and school pin labels are not treated as verified frontage identities. Catalogue entry only; no frame-level register rows or coordinates assigned.
 - [Surabaya — Bratang Gede / Ngagel Gede, Ngagelrejo GSV follow-up (2026-12-08)](../field-notes/indonesia/2026-12-08_surabaya-bratang-gede-ngagelrejo-followup.md) — three user-described batches; repeated Sumber Alami and Muvia Cell views are retained as re-observations, spelling variants and the tanker scene remain explicitly unresolved, and no frame-level observation rows or coordinates are assigned.
 
 - [Surabaya — Krukah / Bratang Binangun / Ngagel GSV screenshot intake (2026-12-08)](../field-notes/indonesia/2026-12-08_surabaya-krukah-bratang-ngagel-gsv-intake.md) — 40 user-described screenshot filename mentions across four batches and mixed epochs (2018–2026); repeat aliases, listing/scene mismatches and metadata conflicts retained; no frame-level register rows or coordinates assigned.
