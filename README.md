@@ -154,6 +154,10 @@ Forensic Street View survey of urban POIs, spatial continuity, metadata drift, a
 - [Normalized site–POI–observation model](docs/data-model.md) — separates physical sites, businesses/institutions (POIs), observations, and explicit relationships.
 - [JSON Schema: site](schemas/site.schema.json), [POI](schemas/poi.schema.json), [observation](schemas/observation.schema.json), and [relationship](schemas/relationship.schema.json) — target validation schemas; legacy master files have not yet been migrated.
 
+## Recent Jakarta / Indonesia intake
+
+- [Jakarta Timur — Jl. Kayu Manis Lama / Jl. Pisangan Baru Tengah / Gg. Waru follow-up (2026-12-09)](field-notes/indonesia/2026-12-09_jakarta-pisangan-kayu-manis-gang-waru-followup-reobservation.md) — adds user-described April 2025 frames and mixed-epoch Pisangan Baru / Gg. Waru mentions, while retaining nine reported same-viewpoint aliases and one additional Tb.Zindan Jaya frame as unverified; no frame-level register rows or coordinates assigned.
+
 ## Recent international intake
 - [Chennai — Tambaram / Mudichur / Oragadam Road (SH 48) Street View intake (2026-12-02)](field-notes/international/2026-12-02_chennai-tambaram-mudichur-oragadam-street-view-intake.md) — records April 2026 user-described captures, related POI-pin views and repeat candidates; explicitly preserves the 1000136733.jpg / 1000136734.jpg filename-description conflicts and keeps Tahir Neuroscience Center separate. No original-frame verification, coordinates or master CSV changes.
 - [Medan Timur / MMTC–Unimed and Rambutan–Ciracas intake (2026-12-02)](reports/2026-12-02-medan-east-mmtc-unimed-and-rambutan-cross-corridor-intake.md) — updated with additional July/August 2026 and February 2025 captures, while keeping the Patria Jaya / Jl. Jaya Wijaya group geographically unassigned. No coordinates, stable POI IDs, or master CSV changes.
@@ -219,7 +223,7 @@ Repository: `stephanus-supandi/bloon_gsv_survey`
 
 ## Cross-area master indexes
 
-- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 182 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
+- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 183 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
 - [Recent frame-level observation register](indexes/recent_observation_register.csv) — 55 user-described frame observations plus 12 user-reported duplicate file aliases from the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake.
 - [Index methodology and caveats](indexes/README.md).
 - [2026-12-06 cross-area intake note](field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md).
