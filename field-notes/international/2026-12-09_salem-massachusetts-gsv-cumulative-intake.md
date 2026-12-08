@@ -2,7 +2,7 @@
 
 ## Scope and provenance
 
-This note consolidates five user-described Street View batches for Salem, Massachusetts. The user reports a cumulative tally of **84 place entries** after the fifth batch. This is an intake tally, not an independently verified count of unique businesses, buildings, pins, or currently operating venues.
+This note consolidates ten user-described Street View batches for Salem, Massachusetts. The user-reported cumulative tally reached **89 place entries after Batch 6**; Batches 7–10 are predominantly re-observations and do not change that tally. This is an intake tally, not an independently verified count of unique businesses, buildings, pins, or currently operating venues.
 
 The source material available for this note is the user's written summaries of screenshots. Original screenshot files, exact Google Maps pins/place IDs, source URLs, and image pixels were not independently inspected in this update. All names, dates, visual descriptions, status labels, and duplicate relationships below remain user-reported unless otherwise stated.
 
@@ -250,3 +250,53 @@ The supplied description introduced this batch as nine screenshots, but its tabl
 5. Church St / Washington St corridor grouping is based on the user's supplied descriptions. No exact camera positions, coordinates, parcel boundaries, route geometry, frontage assignments, or adjacency claims are added.
 6. Original screenshot pixels and supplied map/share URLs were not independently inspected in this update. All descriptions remain **USER-DESCRIBED / PROVISIONAL**.
 
+
+
+## Batch 9 — Essex St / Washington St / Front St / New Derby St / Charter St; 10 screenshot observations
+
+All ten screenshots in this batch were reported as July 2025 imagery. Descriptions, listing details, addresses, and opening hours below are user-supplied and have not been independently checked against original screenshot pixels or live business listings.
+
+| # | Candidate / pin | Reported imagery date | User-described scene and metadata |
+|---|---|---|---|
+| 1 | Laura Lanes Skin Care | July 2025 | 242 Essex St; teal storefront awning, display windows with plants, and a metal side door. User-reported day-spa card showed open / closing at 7:00 pm; regular hours supplied as Tue–Fri 11:00 am–7:00 pm and Sat 11:00 am–6:00 pm, closed Mon and Sun. Re-observation candidate from Batch 2. |
+| 2 | Black Cat Curiosity Shoppe | July 2025 | 234 Essex St; ground-floor corner storefront beneath a multi-story red-brick building, with dark shop sign, sidewalk planters, nearby fire hydrant, streetlight, and crosswalk markings. User-reported hours: Mon, Thu, Sun 11:00 am–8:00 pm and Fri–Sat 11:00 am–10:00 pm, closed Tue–Wed. Re-observation candidate from Batch 2. |
+| 3 | New England Soup Factory | July 2025 | 140 Washington St; brick block with sage-green storefront trim, hanging gooseneck lamps, and parked vehicles. User-reported card: homemade soups / light fare, $10–20; hours Mon–Fri 11:00 am–7:00 pm and Sat 12:00 pm–6:00 pm, closed Sun. Re-observation candidate from Batch 2. |
+| 4 | Tobie's Jewelry | July 2025 | 142 Washington St; sage-and-white trimmed ground floor, angled display windows, steps to a green door, and overhead signage. User-reported hours Wed–Sat 10:00 am–5:00 pm, closed Mon, Tue, and Sun. Re-observation candidate from Batch 2. |
+| 5 | Front Street Coffeehouse | July 2025 | 20 Front St; close view with window boxes, sidewalk A-frame sign, and parking signs on a utility pole. Re-observation candidate from Batch 2. |
+| 6 | Front Street Coffeehouse | July 2025 | 20 Front St; wider street view looking down Front St past a delivery truck and parked vehicles. Retain as a separate scene observation of the same named candidate, not a second coffeehouse. |
+| 7 | Artists' Row | July 2025 | 24 New Derby St; low-rise green-roofed structures and a painted mural wall across a street crosswalk, with a black SUV and pedestrian-crossing sign. User-reported description: artist studios / creative spaces; daily hours 10:00 am–8:00 pm. Re-observation candidate from Batch 2. |
+| 8 | Peabody Essex Museum | July 2025 | Close view of horizontal banded brick-and-stone facade with low green plantings along the base. User-reported address 161 Essex St and museum description. Re-observation candidate from Batch 2. |
+| 9 | Salem Witch Trials Memorial | July 2025 | View along Charter St beside brick and stone walls, a stairway with metal handrail, and brick-paved sidewalk. User-reported memorial address 24 Liberty St and description of inscribed granite stones beside a historic burial ground. Earlier Batch 2 description reported a brick building rather than the memorial; retain the pin-to-scene correspondence as **UNCERTAIN** until the original frame and exact pin are checked. |
+| 10 | Perry & Perry (pin label) | July 2025 | Front St tree-lined sidewalk and street view; user reports no separate matching directory listing for the screenshot label. Treat as a pin/scene observation only; do not infer a law-office frontage or business identity from the label. Re-observation candidate from Batch 2. |
+
+**Repeat and identity controls:** All named candidates have earlier appearances in Batch 2. Front Street Coffeehouse contributes two July 2025 scene observations in this batch. The Perry & Perry frame does not independently establish a matching directory listing or business frontage. The Salem Witch Trials Memorial pin-to-scene match remains unresolved; the street address and memorial description are user-supplied metadata, not proof that the pictured wall/stairway is the memorial.
+
+## Batch 10 — Charter St / downtown Salem; 10 screenshot observations
+
+The supplied set contains ten observations across three reported imagery epochs: six July 2025, two August 2025, and two November 2020. All descriptions and pin labels remain user-reported.
+
+| # | Candidate / pin | Reported imagery date | User-described scene and metadata |
+|---|---|---|---|
+| 1 | Salem Housing Authority | July 2025 | Multi-story brick and concrete/stucco building along Charter St, with a sign post, newly staked tree, yellow fire hydrant, and red SUV near the curb. Re-observation candidate from Batch 2. |
+| 2 | 1925 at the Hawthorne | August 2025 | Corner red-brick facade with white quoining, dark awnings, window flower boxes, A-frame sidewalk sign, and a white flag overhead. Re-observation candidate from Batch 2. |
+| 3 | Hawthorne Hotel | August 2025 | Red-brick facade with a “HISTORIC HAWTHORNE HOTEL 1925–2025 100th ANNIVERSARY” banner, dark-blue awning, flower box, and “OPEN” A-frame board. Re-observation candidate from Batches 2 and 5. |
+| 4 | Salem Armory Regional Visitor Center | November 2020 | Red-brick wall with pilasters, green double doors, New Liberty St street sign, “NO THRU TRAFFIC” sign, and crosswalk in the foreground. Re-observation candidate from Batches 2 and 4; preserve separately from the July 2025 view. |
+| 5 | The Salem Haunted Magic Show | July 2025 | Street view with a classical stone colonnade/portico and adjacent brick arch building, parked cars, parking meter, and pedestrians. Re-observation candidate from Batch 2. |
+| 6 | Tabernacle Congregational Church U.C.C. | July 2025 | Stone church facade with tall multi-pane windows, white-trimmed entrance steps and metal railings, church message board, and a black SUV in front. Re-observation candidate from Batch 2. |
+| 7 | Law Office of Thomas J. Taranto, P.C. | July 2025 | Grey clapboard facade with white bracketed trim, wooden double doors marked “26”, concrete steps, evergreens, and a parked car. Re-observation candidate from Batch 2. |
+| 8 | Witch Dungeon Museum | July 2025 | Brown clapboard/shingle building with brick foundation, orange-and-black banners, wooden stocks/pillory displays on the brick sidewalk, and a white pickup in front. Re-observation candidate from Batch 2. |
+| 9 | Gallows Hill Museum/Theatre | July 2025 | Two-story red-brick building with shingled ground-floor canopy, small wooden booth, barrels, landscaped planters, globe streetlamp, and red car in front. Re-observation candidate from Batch 2. |
+| 10 | Koiles Pratt Family Law Group | November 2020 | Slate-blue clapboard upper facade over red brick, black metal fencing, “LUXURY RENTALS” sign, and paved parking/lot area. Re-observation candidate from Batch 2; retain the visible rental sign as scene evidence without inferring ownership, tenancy, or a business relationship. |
+
+**Repeat and temporal controls:** All ten candidates have earlier appearances in Batch 2. Salem Armory is reported in November 2020 here and July 2025 in Batch 4; preserve both epochs and do not infer a change in use or condition from these descriptions alone. The Hawthorne Hotel and 1925 at the Hawthorne are separate pin labels/candidates; do not merge them based only on shared building context. Koiles Pratt's “LUXURY RENTALS” sign is not evidence of the law group's tenancy or ownership.
+
+## Batch 9–10 cumulative controls
+
+1. These batches contribute **20 reported screenshot observations** (10 + 10), not 20 new POIs.
+2. The previous user-reported cumulative tally of **89 place entries remains unchanged**; no new unique-POI count is inferred.
+3. Batch 9 imagery: 10 observations reported as July 2025. Batch 10 imagery: six July 2025, two August 2025, and two November 2020.
+4. Opening hours, prices, categories, addresses, and business descriptions are user-reported listing metadata. They are not independently verified and must not be treated as current operating status.
+5. Repeat candidates are retained as observations. In particular, Front Street Coffeehouse has two distinct July 2025 views in Batch 9; Salem Armory has reported November 2020 and July 2025 views across batches.
+6. Perry & Perry remains a pin-label/scene-only observation without a confirmed matching directory listing. Salem Witch Trials Memorial's scene match remains **UNCERTAIN**.
+7. No coordinates, stable POI IDs, exact camera positions, route geometry, adjacency, property boundaries, ownership, tenancy, or current operating status are assigned.
+8. Original screenshot pixels were not independently inspected in this update. All descriptions remain **USER-DESCRIBED / PROVISIONAL**.
