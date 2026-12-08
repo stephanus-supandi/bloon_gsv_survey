@@ -1,0 +1,85 @@
+# Surabaya — Krukah / Bratang Binangun / Ngagel GSV screenshot intake
+
+- Source ID: SRC-0179
+- Intake date: 2026-12-08
+- Reported Street View / screenshot epochs: March 2018, March 2022, November 2023, March 2024, April 2024, May 2024, February 2026
+- Evidence basis: user-provided descriptions of screenshot files; original image files were not attached in this intake.
+- Visual verification status: `USER_DESCRIBED_NOT_VISUALLY_VERIFIED`
+- Scope: user-described screenshot inventory for Jl. Krukah, Jl. Krukah Tim. I / II, Jl. Bratang Binangun I / II, Jl. Ngagel / Ngagel Jaya Selatan and nearby scenes, Surabaya.
+- Intake count correction: four supplied batches contain **40 screenshot filename mentions**, not 39. The fourth batch contains ten entries. This is a screenshot-source count only, not a count of unique scenes, businesses, buildings, or POIs.
+- This is a source-note intake only. No frame-level observation rows are appended pending normalization and comparison against original image files.
+
+## Batch A — files 1000141448.jpg to 1000141457.jpg
+
+1. **URBAN MOBIL** — `1000141457.jpg`, February 2026. User describes a dark-grey corrugated-sheet garage frontage with a red-white URBAN MOBIL sign, a white SUV and other vehicles under a tiled canopy at right, a central rolling door, trees at left, and a grey upper building.
+2. **Blonjo Neng Bu.Sugeng** — `1000141456.jpg`, April 2024. User describes a small shop/warung with tiled and sheet-metal roofing, a grey pushcart, a yellow “DIJUAL TANPA PERANTARA...” banner, a blue “...#InternetTerbaik POT.26” banner and flagpole, and a “Jl. Krukah” road marking.
+3. **Sastra Wardi & Partners** — `1000141455.jpg`, April 2024. User describes a building with a white gate, potted plants and paved forecourt, a blue “...#InternetTerbaik DEPOT 26” banner, an upper tiled-roof house with laundry on a balcony, and part of a red kiosk/yellow banner at right. Listing category reported as legal services.
+4. **Barber Barokah** — `1000141454.jpg`, April 2024. User describes a road marking beginning “Jl. Bratang Bi...”, a red-tiled house with red-white pillars, a small kiosk near a utility pole, soil/debris piles, trees, and part of a silver car. The described scene does not independently establish a visible Barber Barokah sign.
+5. **32 Jl. Bratang Binangun I** — `1000141453.jpg`, February 2026. User describes a two-storey shop-house with an open rolling door and yellow-red “INDAH LOGISTIK CARGO...” banner, office furniture/equipment inside, textured wall and plants at right, and an upper balcony with black railing.
+6. **Ugan Sticker** — `1000141452.jpg`, February 2026. User describes a shaded street, a black pickup/double-cab with graphic stickers on its rear bed at right, and a metal fence/house terrace at left.
+7. **NOTARIS CHRISTIANA EKA SETYAWARDHANI, SH** — `1000141451.jpg`, February 2026. User describes a white notary/PPAT office frontage, glass door/windows, wall AC, black motorcycle, plant pots, palm tree, and framed signboard. User-reported listing metadata: 5.0 stars / 4 reviews; Notary public; Open now.
+8. **Distrik Metropolitan** — `1000141450.jpg`, February 2026. User describes a red sheet-metal-roofed kiosk/cafe with green bamboo-style screen marked “TASTE OF SUMATRA” and Chinese characters, a white-black motorcycle, metal tables/chairs, dark metal door, trees and overhead cables. User-reported listing metadata: 4.6 stars / 757 reviews; Cafe; Rp 1–25,000; Open, closes 12:00 am.
+9. **Ugan Sticker (susulan)** — `1000141449.jpg`, February 2026. User describes a road scene with a motorcyclist in a red jacket/green helmet, a dark parked car at left, a sheet-metal canopy with motorcycles and blue container at right, and tiled roofs behind. Treat as a possible related view to `1000141452.jpg`, not a confirmed duplicate or same pin.
+10. **Kebab Bosman, Ngagel** — `1000141448.jpg`, February 2026. User describes a silver sedan, a modern three-storey building with red frame accents and vertical fins, a pole-mounted information/price board, trees, and a blue cart/older building in the distance.
+
+## Batch B — files 1000141438.jpg to 1000141447.jpg
+
+1. **WARKOP MBAH MANUL** — `1000141447.jpg`, March 2022. User describes a white-black house/warung marked “63”, red tiled roof, blue cart, parked motorcycles, a seated person, a passing white hatchback, grey multi-storey building and trees.
+2. **Toko Murah** — `1000141446.jpg`, April 2024. User describes a shaded street, rear/bed of a blue loaded pickup at right, shop-house row with green-yellow banners, pedestrian on sidewalk, motorcycles and distant traffic. User-reported listing metadata: 5.0 stars / 2 reviews; Convenience store; Open, closes 9:00 pm.
+3. **PT Luxindo Raya** — `1000141445.jpg`, April 2024. User describes a concrete-floored garage/frontage with blue accents and a large “PT. LUXINDO RAYA / JL. BRATAN... NO. 65 SURABAYA / TELP. 031-5... - 5939054” banner depicting household/electronic goods, plastic chairs and goods in a mostly empty interior, and part of a silver car. User-reported listing metadata: 3.6 stars / 14 reviews; Electronics store.
+4. **Masjid Sabilul Mutathohhirin** — `1000141444.jpg`, April 2024. User describes a white two-storey mosque with green upper canopy, a geometric green-yellow-blue dome, a large banner/billboard at front, passing white car, blue plant pot and a silver-tarp-covered vehicle.
+5. **Smile clean & laundry / PT Anugerah GlObal S...** — `1000141443.jpg`, March 2018. User describes a blue-fenced house/shop under dense trees, partial blue “...mile Laundr...” banner and timber/tarpaulin canopy, parked black-red motorcycle, patterned pot/bin near utility pole, and buildings/red banner to the left.
+6. **Bengkel Hidayah Motor** — `1000141442.jpg`, April 2024. User describes “Tim. II” road marking, silver MPV with hood open and red-black sticker, two silver cars at a shaded workshop, blue door/wall and a seated person inside.
+7. **WARUNG BERKAH KOPI DAN NASI** — `1000141441.jpg`, April 2024. User describes a warung behind black metal fence and ornamental ferns under trees, yellow banner reading “NASI BERAS MERAH / NASI CAMPUR NASI BERAS JAGUNG”, tables/chairs on terrace and concrete forecourt.
+8. **Servise Dinamo Soetrisno** — `1000141440.jpg`, March 2022. User describes “Jl. Krukah Tim. I” marking, black pickup with red metal rack, rear of dark-brown MPV, blue car, motorcycles and a workshop area under trees.
+9. **Pos PAUD Terpadu Putra Sejahtera** — `1000141439.jpg`, April 2024. User describes partial road markings “...ratang Binangun II” and “Jl.”, a small white post/kiosk, white hatchback, motorcycles and a loaded truck.
+10. **Bengkel Hidayah Motor (duplikat/susulan)** — `1000141438.jpg`, April 2024. User reports same angle/conditions as `1000141442.jpg`, including the silver MPV with hood open, two silver cars, “Tim. II” marking and blue workshop door. User-reported listing metadata: “Hidayah Jaya Motor / BENGKEL MOBIL”, 4.7 stars / 46 reviews; Auto repair shop; Open, closes 9:00 pm. Treat the repeat as user-reported; no pixel/hash comparison was performed.
+
+## Batch C — files 1000141428.jpg to 1000141437.jpg
+
+1. **Smile clean & laundry / PT Anugerah GlObal S...** — `1000141437.jpg`, April 2024. User describes “Jl. Krukah Tim. II” marking, silver MPV with “TRD Sportivo” sticker, white vehicle behind, motorcycles near buildings and dense tree canopy. Same supplied label as `1000141443.jpg` (March 2018), but this is a different reported epoch and scene description; not merged.
+2. **Bakpao Chik Yen - Bratang Binangun** — `1000141436.jpg`, May 2024. User describes “Jl. Bratang Binangun I” marking, illustrated/graffiti-style cart, rolling doors and white upper-storey building, sheet-metal stall with blue tarp and white generator/machine, large tree and utility pole.
+3. **Nusaraya Tour & Travel** — `1000141435.jpg`, March 2024. User describes shop-house row beside white road markings, dark MPV, purple-grey and blue rolling doors, dark gate, small tree with black bench, and dark-blue upper building. User-reported listing metadata: 4.7 stars / 18 reviews; Travel agency; Open, closes 5:00 pm.
+4. **elzatta DAUKY Ngagel Surabaya** — `1000141434.jpg`, March 2024. User describes purple shop-house facade with red “DAUKY” lettering above, red car and black MPV parked in front, motorcycles, purple rolling door and road markings.
+5. **Toyo Tires** — `1000141433.jpg`, May 2024. User describes tyre/rim workshop with grey-blue frontage, “HSR...” and “CICILAN TANPA KARTU KREDIT” banners, orange rolling door, black tyres and adjacent brown/green-fronted building. User-reported listing metadata: 4.6 stars / 11 reviews; Tire shop; Open, closes 5:00 pm.
+6. **Merdeka Reklame** — `1000141432.jpg`, May 2024. User describes a white scooter carrying two helmeted riders in front of “REKLAME MERDEKA / NGAGEL JAYA SELATAN NO. 113 SURABAYA” sign and service list, large tree, and graffiti-marked gates.
+7. **Nyetak-O** — `1000141431.jpg`, March 2024. User describes “Jl. Ngagel M...” marking, multi-storey building with dark/blue upper facade, blue rolling door, small cart/kiosk and partial “...nyetak-o...” sign, small tree and black bench. User-reported listing metadata: 3.9 stars / 24 reviews; Print shop; Open, closes 6:00 pm.
+8. **Nusaraya Tour & Travel (duplikat/susulan)** — `1000141430.jpg`, March 2024. User reports same angle as `1000141435.jpg`, with same shop-house row, purple/blue rolling doors, dark MPV, small tree/bench and dark-blue upper building. User-reported listing metadata repeats 4.7 stars / 18 reviews; Travel agency; Open, closes 5:00 pm.
+9. **VIP OPTICAL** — `1000141429.jpg`, March 2024. User describes shop-house row with purple rolling door under pin, partial “...zatta” and “DAUKY” signs, black MPV, red car rear, motorcycles, small tree and black bench. User-reported listing metadata: 5.0 stars / 3 reviews; Optician; Open, closes 9:00 pm.
+10. **elzatta DAUKY Ngagel Surabaya (duplikat/susulan)** — `1000141428.jpg`, March 2024. User reports same angle/conditions as `1000141434.jpg`, with purple facade, red DAUKY lettering, red car, black MPV, motorcycles and white road markings. User-reported listing metadata: 4.7 stars / 66 reviews; Clothing store; Open, closes 9:00 pm. Rating/review metadata differs from the other supplied DAUKY mention and is retained as a separate user-reported snapshot, not reconciled.
+
+## Batch D — files 1000141415.jpg to 1000141424_2.jpg
+
+1. **Bakpao Chik Yen - Bratang Binangun (susulan)** — `1000141424_2.jpg`, May 2024. User reports same described scene as `1000141436.jpg` and `1000141424.jpg`: “Jl. Bratang Binangun I” marking, illustrated cart, rolling doors, white upper-storey building, blue-tarp stall and white generator/machine.
+2. **Strike - Toko Velg Ban Spooring Mobil Surabaya** — `1000141423_2.jpg`, November 2023. User describes “Ngagel Jaya Selatan St” marking, traffic, white SUV parked at right, “SABLON SATUAN PROSES CEPAT” billboard, large tree and distant tyre/rim sign. User-reported listing metadata: 5.0 stars / 6,557 reviews; Wheel store; Open, closes 9:30 pm.
+3. **Toko Gudange Tas** — `1000141422_2.jpg`, November 2023. User reports same road view/conditions as `1000141423_2.jpg`, with traffic, white SUV, billboard and tree. This is a different listing label attached to a described same-scene view; do not assume it identifies the billboard, building, or Strike premises.
+4. **Profokator Kopi** — `1000141421_2.jpg`, February 2026. User describes a yellow-green metal-fenced area over a drain, red fence at left, white MPV in yard, red-yellow-green striped rolling door, parked motorcycle, green bin, trees and utility pole. Same supplied scene description as `1000141421.jpg`; repeat alias only, not a new scene observation.
+5. **PT. Sampurna Mega Surya / My Travel** — `1000141420_2.jpg`, May 2024. User describes a motorcyclist in green checked jacket/white helmet, wooden “Bubur...” cart, brick pile and building with banners/signage, large tree and distant parked motorcycles. Same supplied scene description as `1000141420.jpg`; repeat alias only.
+6. **Prima Advertising & Digital Printing** — `1000141419_2.jpg`, February 2026. User describes a shaded road with white edge marking, motorcycles parked under trees, equipment/racks and chairs/tables near dark posts, and small debris/wood. Same supplied scene description as `1000141419.jpg`; repeat alias only.
+7. **CV. Tiga Jaya** — `1000141418_2.jpg`, February 2026. User describes “TOKO PIGURA SARI JAYA” blue sign and smaller “PIGURA...” sign near a large tree, rear of white MPV, metal frame/fence and wooden bench, and a walled/railed area. Same supplied scene description as `1000141418.jpg`; repeat alias only.
+8. **Sunda Motor** — `1000141417.jpg`, February 2026. User describes a red scooter with two riders, many motorcycles parked in a yard, dark-orange multi-storey building and white building with partial “WAR...” sign, large tree and seated person near a pole. User-reported listing metadata: 5.0 stars / 4 reviews; Auto repair shop.
+9. **88 Advertising** — `1000141416.jpg`, February 2026. User describes a rightward continuation from the area in `1000141417.jpg`: rear of white SUV, red scooter with two riders, many parked motorcycles, open-canopy building with people inside and dark building at left. The described spatial relation is user-reported; it does not establish shared premises or business relationships with Sunda Motor.
+10. **PT. BAHANA ASIA SENTOSA** — `1000141415.jpg`, February 2026. User describes busy street with yellow-red open-bed pickup marked “16 MILYAR DEPO BANGUNAN”, passing vehicles, white-grey building with rusted/open roof section and green door/wall, multi-storey building at right, large tree and tall cellular/BTS tower.
+
+## Repeat / cross-batch controls
+
+- **Bengkel Hidayah Motor:** `1000141438.jpg` is reported as the same angle/conditions as `1000141442.jpg`; user-described duplicate, not image/hash verified.
+- **Nusaraya Tour & Travel:** `1000141430.jpg` is reported as the same angle as `1000141435.jpg`; user-described duplicate, not image/hash verified.
+- **elzatta DAUKY:** `1000141428.jpg` is reported as the same angle/conditions as `1000141434.jpg`; rating/review metadata differs between the two supplied descriptions and is not reconciled.
+- **Bakpao Chik Yen:** `1000141424_2.jpg`, `1000141424.jpg`, and `1000141436.jpg` are described as the same scene/view. Keep filename-level provenance; do not count as three distinct POIs.
+- **Strike / Toko Gudange Tas:** `1000141423_2.jpg` and `1000141422_2.jpg` are described as the same road scene but have different listing labels. This is a scene/listing mismatch candidate, not evidence of a shared business.
+- **Profokator Kopi, PT Sampurna Mega Surya / My Travel, Prima Advertising & Digital Printing, CV. Tiga Jaya:** suffixed files `1000141421_2.jpg` through `1000141418_2.jpg` repeat the respective supplied descriptions for the non-suffixed files `1000141421.jpg` through `1000141418.jpg`. They are filename variants / user-reported repeat aliases; no pixel or hash check was performed.
+- **Ugan Sticker:** `1000141449.jpg` and `1000141452.jpg` may relate to the same named listing, but the descriptions differ in viewing direction/content. Retain both pending visual comparison.
+- **Smile clean & laundry:** `1000141443.jpg` (March 2018) and `1000141437.jpg` (April 2024) share a supplied label but represent different reported epochs and scene descriptions; do not merge without visual/spatial evidence.
+- **Sunda Motor / 88 Advertising:** adjacent/continuation scene is user-described only; no shared premises, ownership, or tenancy inferred.
+- **Toko Gudange Tas / Strike:** same described scene with distinct labels remains unresolved; no pin-to-building identity assigned.
+
+## Evidence limits and exclusions
+
+- All descriptions above are user-provided summaries; original screenshot image files were not attached, inspected, or checksum-verified. Status remains `USER_DESCRIBED_NOT_VISUALLY_VERIFIED`.
+- The 40 filename mentions are not 40 unique scenes or 40 unique businesses. Seven suffixed `_2` files are described as repeat aliases of previously supplied filename/scene entries; retain the source files/mentions but do not count those aliases as new scene observations without visual confirmation.
+- Listing labels, visible signage, road markings, physical scene descriptions, and user-reported metadata remain separate evidence types.
+- Ratings, review counts, categories, prices and opening hours are user-reported listing metadata snapshots, not independently verified current values.
+- Street View/screenshot epoch is kept separate from listing metadata capture time.
+- No coordinates, Place IDs, stable POI IDs, exact pin-to-scene matches, building boundaries, address corrections, ownership, tenancy, route geometry, or current operating status are assigned.
+- No frame-level observation register rows are appended in this intake. The Taman Galaxy master CSV and `survey_log.csv` remain unchanged.
