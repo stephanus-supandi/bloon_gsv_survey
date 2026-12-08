@@ -159,9 +159,25 @@ The source material available for this note is the user's written summaries of s
 - ChezCasa's temporarily-closed label and "For Rent" sign are screenshot-era evidence only. They do not independently establish current occupancy, permanent closure, or the present tenant.
 - Hawthorne Hotel and Moody's Home & Gifts were repeats in this batch and are not counted as new additions.
 
+## Batch 6 — 5 reported additions; cumulative reported tally 89
+
+### Food and drink
+- Melt Ice Cream
+- Odd Meter Coffee Co — user-reported rating: 4.8★ from 633 reviews; rating capture date and platform were not supplied
+- The Juicery
+- Dire Wolf Tavern
+
+### Bank
+- Salem Five Bank
+
+**Repeat handling:**
+- Fifteen screenshots in this batch were reported as repeats of places already covered. Their individual identities were not enumerated in the supplied summary, so they are retained only as an aggregate repeat count and are not added to the cumulative place-entry tally.
+- No image dates, closure notices, addresses, coordinates, or exact pin-to-frontage matches were supplied for the five additions. Record those fields as **UNKNOWN / NOT SUPPLIED**, not inferred.
+- The Odd Meter Coffee Co rating is user-reported metadata, not independently checked; do not assume it is current or identify the rating platform.
+
 ## Cross-batch controls
 
-1. **84 is a user-reported cumulative entry tally**, not a verified unique-POI count. Do not silently convert it into "84 unique businesses."
+1. **89 is a user-reported cumulative entry tally**, not a verified unique-POI count. Do not silently convert it into "84 unique businesses."
 2. Retain repeat screenshots as re-observations when they provide a different imagery epoch or scene. Known repeats include Front Street Coffeehouse (within Batch 2), Armory Visitor Center (2020 and July 2025), Hawthorne Hotel, and Moody's Home & Gifts. Eight additional Batch 4 screenshots were reported as repeats, but their individual identities were not enumerated in the supplied summary.
 3. Keep the map pin, displayed place label, visible storefront/sign, building, and actual business identity as separate evidence layers. A pin does not prove that the pictured building is the named place.
 4. Preserve imagery dates as reported. Old imagery (especially 2012, 2018, and 2020) is historical visual evidence, not a current business-status check.
@@ -173,7 +189,7 @@ The source material available for this note is the user's written summaries of s
 ## Dataset status
 
 - Intake status: **PROVISIONAL / USER-DESCRIBED**
-- Reported cumulative entries: **84**
+- Reported cumulative entries: **89**
 - Verified unique POIs: **NOT ESTABLISHED**
 - Coordinates / stable IDs: **NOT ASSIGNED**
 - Current business status: **NOT VERIFIED**
