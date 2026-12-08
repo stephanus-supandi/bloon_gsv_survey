@@ -156,6 +156,7 @@ Forensic Street View survey of urban POIs, spatial continuity, metadata drift, a
 
 ## Recent Jakarta / Indonesia intake
 
+- [Jakarta Selatan — Cipedak / Jl. Moch. Kahfi II, Gg. H. Suaib; Lenteng Agung and Bekasi map outlier intake (2026-12-09)](field-notes/indonesia/2026-12-09_jakarta-cipedak-moch-kahfi-ii-lenteng-agung-bekasi-map-intake.md) — 42 user-described screenshot references; separates the Cipedak / Kahfi II cluster from Lenteng Agung and a Bekasi map-only outlier, retains repeated names as candidates, and makes no coordinates or normalized POI assignments.
 - [Jakarta Timur — Jl. Kayu Manis Lama / Jl. Pisangan Baru Tengah / Gg. Waru follow-up (2026-12-09)](field-notes/indonesia/2026-12-09_jakarta-pisangan-kayu-manis-gang-waru-followup-reobservation.md) — adds user-described April 2025 frames and mixed-epoch Pisangan Baru / Gg. Waru mentions, while retaining nine reported same-viewpoint aliases and one additional Tb.Zindan Jaya frame as unverified; no frame-level register rows or coordinates assigned.
 
 ## Recent international intake
@@ -223,7 +224,7 @@ Repository: `stephanus-supandi/bloon_gsv_survey`
 
 ## Cross-area master indexes
 
-- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 183 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
+- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 184 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
 - [Recent frame-level observation register](indexes/recent_observation_register.csv) — 55 user-described frame observations plus 12 user-reported duplicate file aliases from the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake.
 - [Index methodology and caveats](indexes/README.md).
 - [2026-12-06 cross-area intake note](field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md).
