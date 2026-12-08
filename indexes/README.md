@@ -17,6 +17,7 @@ This folder contains two spreadsheet-compatible CSV files:
 
 ## Latest source notes
 
+- [Surabaya — Krukah / Bratang Binangun / Ngagel GSV screenshot intake (2026-12-08)](../field-notes/indonesia/2026-12-08_surabaya-krukah-bratang-ngagel-gsv-intake.md) — 40 user-described screenshot filename mentions across four batches and mixed epochs (2018–2026); repeat aliases, listing/scene mismatches and metadata conflicts retained; no frame-level register rows or coordinates assigned.
 - [Cainta / Anaheim Hills / Cardiff cross-area intake](../field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md)
 - [Grangetown, Cardiff — Clare Road / Stafford Road / Cornwall Street follow-up](../field-notes/international/2026-12-06_grangetown-cardiff-clare-stafford-cornwall-followup-intake.md)
 - [Central Jakarta — Kebon Sirih / Sabang / Teuku Cik Ditiro incremental follow-up (2026-12-07)](../field-notes/indonesia/2026-12-07_central-jakarta-kebon-sirih-sabang-cik-ditiro-incremental-followup.md) — 50 user-described pin/photo mentions across ten groups; repeats and co-location candidates retained, no coordinates assigned.
