@@ -389,3 +389,42 @@ The following 40 screenshot observations were supplied in the latest intake. Fil
 - The user-supplied ratings, categories, hours and timing strings are preserved as reported; they have not been independently checked and may represent map metadata rather than what is visible in Street View.
 - No latitude/longitude, exact pin offsets, address validation, live business status, or final deduplication has been established.
 - Continue keeping Depok (February 2024) and Lampung/Pringsewu (July 2026) as separate regional datasets.
+
+
+## 8. Second-pass transcription notes — repeated Lampung / Pringsewu batch
+
+Received a second wording pass for the same 20 July 2026 screenshot IDs already recorded in Sections 3.2:
+- Jl. Ahmad Yani, Pringsewu: `1000142236.jpg` through `1000142228.jpg` (10 screenshot IDs, with numbering gaps).
+- Rantau Tijang–Gedongtataan / Jl. Ahmad Yani: `1000142270_3.jpg` through `1000142260_3.jpg` (10 screenshot IDs, with numbering gaps).
+
+This is a transcription refinement, **not 20 additional unique screenshots**. Preserve the first-pass records in Section 3.2 and use this note to retain details emphasized in the second pass. Do not increment the unique screenshot count.
+
+### Second-pass details — Jl. Ahmad Yani, Pringsewu
+- 502 Jl. Ahmad Yani — `1000142236.jpg`: explicitly records Omada / VIGI / tapo / PROTON CCTV PRINGSEWU and Dahua signage, glass door, dark roller door, tall framed sign, ATM and AgenBRILink MINI ATM posts, and blue-white kiosk. Supplied text: “5 months ago · See more dates.”
+- Kamiko Collection — `1000142235.jpg`: explicitly notes the green-yellow character artwork on the passing box truck, blue ATM kiosk and round sign, distant Indomaret board, and Jl. Ahmad Yani marking. Supplied metadata: 5.0★ (1), Clothing store, Open 24 hours.
+- Warung sate mbah kakung — `1000142234.jpg`: explicitly notes the twisted iron fence, motorcycle beneath the awning, green-yellow dome/ornament on the two-storey building behind, and blue ATM kiosk/round sign.
+- JNE Pringsewu — `1000142237.jpg`: explicitly records the paved forecourt enclosed by blue walls, two-storey JNE EXPRESS office, orange kiosk with partial “...NITA” sign, and tiled-roof building on the right.
+- KSPPS BMT Fajar Bina Sejahtera Pringsewu — `1000142233.jpg`: explicitly records the hipped/tiled roof, open dirt yard with dark car, tree line, motorcycle canopy and green-white building behind. Supplied metadata: 5.0★ (9), Bank, Closed / opens 8.00 am Thu.
+- MAJU SEJAHTERA BAN — `1000142232.jpg`: explicitly records grey wall with green pillars, large tree, yellow sign/banner post, green gate pillar, orange-yellow building, small hydrant/post and gravel yard.
+- Chocago Style — `1000142231.jpg`: explicitly records the clothing rack and standing CHOCAGO STYLE board, plus NOTARIS ARIE OKTARA, S.H., M.Kn. and LESEHAN BAITUNA signs on the left post.
+- Rajawali Nusantara (Ikan bakar & pecel lele) — `1000142230.jpg`: explicitly records the low wood/iron barrier, cream roller doors, motorcycle in the forecourt, and mural building with plastic seating.
+- Mie Teluk Sidoharjo — `1000142229.jpg`: explicitly records yellow parking-line markings, three-storey white-green building with climbing plants, blue facade and curved white building.
+- Baruddin — `1000142228.jpg`: explicitly records blue-green roller doors, goods/drinks display, CRYSTALIN banner, long table/benches and small cart. Supplied category/timing: Kiosk · 7 hr 48 min.
+
+### Second-pass details — Rantau Tijang–Gedongtataan / Jl. Ahmad Yani
+- Sania Store — `1000142270_3.jpg`: second pass emphasizes the three roller-door colors (green, dark brown, red), APPLE HOUSE board and SANIA STORE banner, blue PDAM board, path toward the blue/red-roofed building behind, and overhead wires.
+- Adank's Shop — `1000142269_3.jpg`: explicitly records the Rantau Tijang–Gedongtataan road marking, green kiosk, parked car/motorcycle, solar-panel streetlight and passing riders. Supplied metadata: Clothing store, Open / closes 10.00 pm · 7 hr 43 min.
+- NYONYA HARUM — `1000142268_3.jpg`: described as a similar viewpoint on the same corridor, with two-storey building, green kiosk, parked vehicles, solar streetlight, passing riders and distant tower. Keep separate pending pin comparison.
+- AMPERA Bang Komeng — `1000142267_3.jpg`: second pass emphasizes white one-storey restaurant frontage, green board, glass/lattice door, IKS ALL... banner and visible furniture/joinery list (LEMARI BAJU, BUFFET TV, PELAVON), plus gravel yard.
+- Genteng Mantili Rahman — `1000142266_3.jpg`: second pass emphasizes open roof/frame, patterned brick wall, blue container/kiosk, MINI ATM board, Pucuk HARUM bottle-shaped billboard and AMPERA BANG KOMENG board.
+- Gading vape store pringsewu — `1000142265_3.jpg`: explicitly records Jl. Ahmad Yani marking, GIANT CELL 2 / SERVICE HP and CUCI STEAM signs, kiosk row, passing white/silver car and motorcyclist.
+- Suzuki Lampung — `1000142264_3.jpg`: second pass describes white dealer with red S logo, blue ground-floor roller door, SUZUKI / MOBIL / PENJUALAN totem and PERSADA LAMPUNG RAYA board. Supplied map metadata still includes “Toyota Auto2000 · Suzuki Lampung”; unresolved mixed-entity metadata.
+- Persada Lampung Raya — `1000142263_3.jpg`: second pass confirms the same described Suzuki / Persada frontage, blue roller door, totem, fence, utility poles/wires and neighboring tarp/roof structure. Keep its separate map label pending pin check.
+- PENAMART PRINGSEWU — `1000142262_3.jpg`: second pass emphasizes the partial “Gedongtataan” road marking, silver car and motorcycles, white perforated concrete fence, red board, coconut tree, open gravel yard and solar streetlight.
+- TOKO BANGUNAN MAKMUR — `1000142260_3.jpg`: second pass describes the yellow-green open-bed truck / refuse-material load, red material and black sacks, plus green-white tiled-roof building and blue BAKSO... board behind it.
+
+### Counting and audit treatment
+- Repeated screenshot IDs in this second pass: **20**.
+- Additional unique screenshot IDs from this second pass: **0**.
+- These revised descriptions supplement the existing records; they do not establish new POIs, coordinates, pin offsets, or confirmed duplicate relationships.
+- Preserve all supplied map labels, ratings, categories and opening-hour strings as unverified source metadata. Visible signs remain scene evidence and are not automatically assigned to a map POI.
