@@ -229,3 +229,39 @@ Do not label a pin as wrong solely because the nearest visible kiosk looks unrel
 - No external business lookup, coordinate verification, address verification, or live operating-status check was performed for this ledger.
 - No POI deduplication has been finalized.
 - This file is an intake/evidence ledger, not a verified master POI CSV.
+
+
+## 1.6 Additional Depok observations — February 2024 and October 2022
+
+### February 2024 — Jl. Kejayaan / Jl. Kawi vicinity (exact street assignment not fully resolved)
+- Central Ketoprak Telor — `1000142656.jpg`; multi-storey building with several ground-floor stalls, including a green KETOPRAK kiosk and a separate MASAKAN PADANG / PAKET 12.000 banner; motorbikes and pedestrians visible. Keep the map POI label distinct from every storefront sign in the frame.
+- Mulyo Motor — `1000142655.jpg`; small workshop/kiosk under a corrugated-metal awning, mini fuel dispenser, red chair and motorcycle; BPR DBL building visible behind.
+- Toko aki Madani Battery — `1000142654.jpg`; roadside kiosk row with WARKOP signage, assorted banners and parked motorcycles; exact storefront boundary unclear.
+- Mulyo Motor — `1000142652.jpg`; reverse-angle view with partial road marking "...ndra Giri", mini fuel dispenser and workshop signs. Candidate related view to `1000142655.jpg`, not merged.
+- Tetap Segar — `1000142651.jpg`; green metal fence in front of shop/warehouse area, yellow banner behind fence and BPR DBL building in background; supplied metadata 4.5★ (242), Home goods store.
+- BPR DBL (PT. BPR Danaberkah Lestari) — `1000142650.jpg`; same described green-fence / blue-grey building context; supplied metadata 4.0★ (50), Bank. Candidate nearby POI relation with Tetap Segar, not evidence of same premises.
+- Distributor Beras Premium, Menir Dan Pecah Prem... — `1000142649.jpg`; concrete forecourt and shophouse row, WAN steak corner banner, closed yellow roller door, motorbike and furniture under awning; visible business identity/physical frontage needs pin-to-sign matching.
+- Chingu Pet Shop — `1000142647.jpg`; kiosk row with Kebuli Basmati and Kedai Pecel Ayam banners, rolling doors and passing motorbike carrying produce; supplied category Pet supply store and status Permanently closed. The visible signs do not independently establish which unit belongs to Chingu Pet Shop.
+- Toko Buah Charlie — `1000142646.jpg`; fruit stall with produce stacks, baskets/crates and dark scooter; supplied metadata 4.6★ (45), Fruit and vegetable store.
+- Madu Pramuka — `1000142645.jpg`; road scene adjacent to fruit stall and red-blue umbrella, with dark minibus and motorcycles in the distance. Treat as a map-label observation, not proof that the fruit stall is Madu Pramuka.
+- UDA.NET — `1000142644.jpg`; kiosk row with NET / PHOTO COPY banner, display shelves and covered motorcycle; supplied metadata 5.0★ (1), Commercial printer.
+- Dua Putri — `1000142643.jpg`; roadside view of metal-roof kiosk row and blue kiosk; street marking only partly read as "Jl. ...a".
+- OPTIK NIKULA (DEPOK) — `1000142642.jpg`; red-white multi-level shop frontage with OPTIK NIKULA sign, UWAIS COMMUNITY text and eyewear posters; motorcycles and people at frontage.
+ 
+### October 2022 — Citanduy Raya / Citanduy VIII / Keadilan branch area
+- Bubur Ayam Pemalang Enak — `1000142641.jpg`; RW 02 gateway and green JL. CITANDUY RAYA street sign, blue kiosk and sign fragment "... CAB KEADILAN - DEPOK".
+- Duta Martabak — `1000142640.jpg`; multi-storey building with greenery/metalwork, blue 44GB / MOON CELL banner, A-frame board and motorcycles; supplied map category Cake shop.
+- Luz Cell — `1000142639.jpg`; nearby/reverse-angle view with same 44GB / MOON CELL banner and kiosk frontage. Candidate relation to Duta Martabak capture; map labels and storefront signs are not interchangeable.
+- Tahu Susu Cihuni Keadilan Raya — `1000142638.jpg`; green-yellow tofu banner and yellow-orange kiosk, customer at counter; supplied metadata 4.6★ (386), Tofu restaurant.
+- Salon Indah — `1000142637.jpg`; bridal/makeup and clothing-rental banners, RUMAH PENGANTIN sign and pickup carrying materials; supplied metadata 3.8★ (8), Hair salon.
+- DR. Widyayanti D — `1000142636.jpg`; Jl. Citanduy VIII marking, pickup carrying materials, RUMAH PENGANTIN sign and roadside traffic.
+- Bubur Ayam Pemalang Enak — `1000142635.jpg`; another street view with palm tree, pushcart, JACK DONUT sign and partial roadside signage. Candidate related observation to `1000142641.jpg`, not merged.
+
+**Candidate duplicate / spatial relations (not merged):**
+- Mulyo Motor `1000142652.jpg` and `1000142655.jpg`: same map label and apparently same workshop/mini-fuel-dispenser scene from different angles; confirm using original captures and pin positions.
+- Tetap Segar `1000142651.jpg` and BPR DBL `1000142650.jpg`: nearby labels in the same green-fence / BPR-building visual context; do not infer shared ownership or same address.
+- Toko Buah Charlie `1000142646.jpg` and Madu Pramuka `1000142645.jpg`: adjacent-looking fruit-stall scene; map label-to-storefront assignment remains unresolved.
+- Duta Martabak `1000142640.jpg` and Luz Cell `1000142639.jpg`: overlapping MOON CELL sign / same kiosk-row context; likely neighboring or overlapping viewpoints, not enough to merge POIs.
+- Bubur Ayam Pemalang Enak `1000142635.jpg` and `1000142641.jpg`: repeated map label with differing street views; candidate same corridor, exact POI relation unconfirmed.
+
+**Pin-audit note:** These observations add examples of label/sign/category ambiguity in dense kiosk rows. In particular, a nearby sign (e.g. WARKOP, KETOPRAK, MASAKAN PADANG, MOON CELL, RUMAH PENGANTIN) is recorded as visible scene evidence only; it is not automatically assigned to the named map POI. No coordinates or measured pin offsets were supplied.
