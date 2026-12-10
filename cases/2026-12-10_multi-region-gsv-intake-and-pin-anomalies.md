@@ -265,3 +265,127 @@ Do not label a pin as wrong solely because the nearest visible kiosk looks unrel
 - Bubur Ayam Pemalang Enak `1000142635.jpg` and `1000142641.jpg`: repeated map label with differing street views; candidate same corridor, exact POI relation unconfirmed.
 
 **Pin-audit note:** These observations add examples of label/sign/category ambiguity in dense kiosk rows. In particular, a nearby sign (e.g. WARKOP, KETOPRAK, MASAKAN PADANG, MOON CELL, RUMAH PENGANTIN) is recorded as visible scene evidence only; it is not automatically assigned to the named map POI. No coordinates or measured pin offsets were supplied.
+
+
+## 1.7 Further Depok observations — February 2024 (Jl. Keadilan Raya / Melur IV / Tungkal)
+
+The following 40 screenshot observations were supplied in the latest intake. Filenames and map metadata are transcribed as given. The descriptions do not provide coordinates or measured pin-to-storefront offsets.
+
+### Jl. Keadilan Raya / Jl. Melur IV
+- KLINIK DOKTER UMUM — `1000142690.jpg`; two-storey grey shophouse, white-railed balcony with potted plants, blue ground-floor roller door, green-gold iron fence, black fence marked P, white CDU truck box and dark MPV/SUV passing.
+- Momo Mini Mart — `1000142689.jpg`; one-storey tin-awning kiosk; vertical PARFUM board, orange RUKO...7782 banner, boxes, blue tarp and brown display cabinet; TOKO ZASKIA sign, grey SUV, CUCIAN MOBIL - MOTOR - SEPEDA sign and partial road marking. Supplied metadata: 4.7★ (3), Children's clothing store, Closed / opens 9.00 am. Keep map category distinct from visible signs.
+- TOKO AKI MOBIL/MOTOR — `1000142688.jpg`; Jl. Melur IV marking; boxes, blue tarp and brown display cabinet, grey SUV, vehicle-wash sign, yellow pedestrian-crossing sign and utility wires.
+- Bakso Bakwan Malang dan Mie Ayam Edy Arek — `1000142687.jpg`; green tin-awning food kiosk with hanging name board, vertical WARTEG board, scooter rider stopped at tiled frontage speaking with pedestrian, passing motorcycle and distant kiosk row.
+- KLINIK HSE MEDIKA — `1000142686.jpg`; dark-grey two-storey shophouse, yellow-orange Animality / DEPOK TIMUR billboard, white banner, brown and blue roller doors with red-white trim, motorcycle, blue drum and exterior AC. Supplied metadata: 5.0★ (1), General practitioner, Open / closes 5.00 pm.
+- Pelangi Interior — `1000142685.jpg`; two-storey shophouse, large upper glass windows with white curtains, PELANGI... ground-floor sign and glass/wood door, orange WALLPAPER Meter Persegi banner, plastic stool and motorcycle. Supplied metadata: 4.3★ (3), Window treatment store, Open / closes 9.00 pm.
+- PT. HSE SWADAYA INDONESIA — `1000142684.jpg`; angled view of two-storey shophouse with blue roller door and red-white trim, motorcycle and blue drum; adjacent Animality... yellow sign and PELANGI... frontage.
+- Es Kelapa Muda Khas Tasikmalaya — `1000142683.jpg`; two-storey building with white-railed balcony and plants, corrugated awning, covered cart/table and blue motorcycle, ornate grey fence. Supplied metadata: 4.5★ (4), Cafe, Closed / opens 10.00 am.
+- KLINIK DOKTER UMUM — `1000142682.jpg`; Jl. Keadilan Raya and partial ...IV markings, dark MPV in road, other cars, truck box and yellow-cab pickup behind, green-gold fence, utility pole with posters and blue flag.
+- Cuci Helm Helmo — `1000142681.jpg`; kiosk frontage with large blue helmo / Cuci Bersih... Kamu di sini billboard, price banner (30rb / 35rb / 25rb), AGS Sport board, closed blue roller door and long white MPV/SUV parked in front.
+
+### Jl. Keadilan Raya / Jl. Tungkal corridor
+- Rental Arafah — `1000142700.jpg`; one-storey tin-awning kiosk with ARAFAR GAME banner, glass display and shelves, motorcycles, BURSA T-SHIRT board, INDOGADAI / ...KEADILAN... billboard and overhead wires.
+- Nasi Goreng Spespial — `1000142699.jpg`; tin-roofed stall row with GADO GADO cart, partial NAS... cart, drinks/ice stall, silver SUV/MPV, INDOGADAI billboard and dense overhead wires.
+- Bursa T-Shirt — `1000142698.jpg`; junction with pink-red brick pillar, green JL. TUNGKAL IV street sign, ...GRATIS and workshop/parts banners, parked motorcycles and INDOGADAI billboard in distance.
+- Handi Speedshop — `1000142697.jpg`; Jl. Tungkal IV and partial ...ungkal VI road markings, kiosk with KIRIM PAKET PASTI blue banner and motorcycle inside, passing rider and INDOGADAI billboard in distance.
+- Kevin Tailor — `1000142696.jpg`; kiosk row, Jl. Tungkal III and Jl. Tungkal VI markings, ANANDA board/display, KIRIM PAKET PASTI banner, two passing riders and dense wires.
+- Tiki AGEN 100 ,DEPOK TIMUR — `1000142695.jpg`; junction, Indomaret with white car, partial ...LAUNDRY facade, ANANDA board, two red scooters and partial road marking.
+- Toko New Borneo — `1000142694.jpg`; electronics shop with yellow-white TOKO BORNEO I sign (other lettering partly read), standing fans and boxed products; supplied metadata: 4.6★ (11), Electronics store, Open / closes 9.30 pm.
+- Bengawan Meatball House 71 Wonogiri — `1000142693.jpg`; two-storey shophouse with bright yellow facade/canopy and partial BAKSO ...GAWAN 7... banner, yellow cart/counter, black car, orange cone, passing rider and tall telecom towers. Supplied metadata: 4.6★ (363), Bakso restaurant, Rp 1–25.000.
+- Razer Gaming — `1000142692.jpg`; angled view of same-described yellow facade and partial bakso banner, black car, riders, parked motorcycles and telecom tower. Do not infer same POI from shared background alone.
+- LKP Raikarti — `1000142691.jpg`; similar yellow-facade scene, black car, passing rider, white truck box and telecom tower. Supplied metadata: 5.0★ (2), After school program, Temporarily closed.
+
+### Jl. Keadilan Raya / Jl. Tungkal IV / Jl. Swadaya Raya
+- AYAM GEPREK ALOFITRAH — `1000142712.jpg`; tall grey retail building with s·teh INDONESIA sign and IMPORTED CLOTHES display/mannequins, closed brown roller door, partial ...10.000 banner, motorcycles and cart in distance. Supplied map timing text: Restaurant · 1 hr 3 min.
+- LKP Raikarti — `1000142710.jpg`; red-green building and gated house marked 12, blue-tarp and purple-covered pushcarts, motorcycles, trees and telecom tower. Supplied metadata: 5.0★ (2), After school program, Temporarily closed.
+- Distributor Beras Premium, Menir Dan Pecah Prem... — `1000142705.jpg`; tiled-roof house with black fence and plants, yellow-red frontage with WAN steak corner board, motorcycle, blue-grey building behind. Supplied metadata: 5.0★ (9), Government ration shop, Closed / opens 10.00 am.
+- Razer Gaming — `1000142711.jpg`; red-green building row, blue-tarp cart and smaller cart, motorcycles, trees and telecom tower. Supplied metadata: 4.2★ (107), Internet cafe, Open 24 hours.
+- Toko maabed — `1000142709.jpg`; red/yellow-roof kiosk row, blue-tarp cart and smaller cart, passing rider, trees and tower. Supplied metadata: 5.0★ (2), Bedding store.
+- Jl. Keadilan raya 410c — `1000142706.jpg`; multi-storey retail row with J&T CARGO and Pizza Hut Delivery (PHD) logos, motorcycles and people, red air dancer near Indomaret, transformer pole and overhead wires. Supplied associated POI metadata: Pizza Hut Delivery - PHD Indonesia, 4.8★ (195), Pizza takeaway, Rp 75–200K, Closed / opens 11.00 am.
+- Chingu Pet Shop — `1000142704.jpg`; one-storey kiosk row with CITRA JAYA banner, motorcycles, dark SUV and silver car, red scooter rider in green helmet and trees.
+- Handi Speedshop — `1000142703.jpg`; GA 05 / JL. BATANGHARI gateway with KOTA DEPOK logo, workshop graphic, partial ...KIR GRATIS and workshop/parts banners, parked motorcycles and dense overhead wires. Supplied metadata: 4.4★ (93), Motorcycle repair shop, Closed / opens 10.00 am.
+- Kevin Tailor — `1000142702.jpg`; RW 05 sign, red-purple brick pillar, red grille fence and motorcycles behind; kiosk with torn blue tarp/banner and parked motorcycles.
+- Handi Speedshop — `1000142701.jpg`; Jl. Tungkal IV marking, kiosk with PARKIR... banner, BURSA T-SHIRT board, low chain posts and distant TIKI board. Supplied metadata: 4.4★ (93), Motorcycle repair shop, Closed / opens 10.00 am.
+- Wr. Nasi Tasya — `1000142723.jpg`; Jl. Swadaya Raya marking, green AL BAROKAH banner, red box/cooler and wooden bench, rusted tin kiosk, bicycle/motorcycle, telecom tower and dense wires.
+- U.D. Bagus Stiadi — `1000142722.jpg`; rusted corrugated kiosk row with partial ...MAS / ...ANGAN / ...BELI signage, silver MPV/minibus, dark SUV and yellow-cab wooden-bed pickup. Supplied category/timing: Produce market · 1 hr 10 min · Closed / opens 10.00 pm.
+- Tiki AGEN 100 ,DEPOK TIMUR — `1000142720.jpg`; junction, grey barred building with blue RUKO... GA 05 board, blue hanging banner and motorcycles, utility pole with cable bundle and partial 150... promotion, Indonesian flag.
+- Indomaret Keadilan Depok — `1000142718.jpg`; Jl. Tungkal IV and partial Keadilan Raya markings, red air dancer, Indomaret / KEADILAN DEPOK board and white car, TIKI board in distance, transformer and wires.
+- Soto Ayam "Bunda Ros" — `1000142717.jpg`; two-storey retail corridor, parked motorcycles, red equipment/cylinder and hose, traffic including silver hatchback, partial ...Jl. T... marking. Supplied map timing: Restaurant · 1 hr 3 min.
+- Toko Nugget Dan Sosis Teguh Frozen Food — `1000142716.jpg`; similar view of two-storey shophouse row, parked motorcycles, red equipment, passing vehicles and food kiosks. Supplied metadata: 5.0★ (5), Food producer, Open / closes 7.00 pm.
+- Klinik RSH — `1000142715.jpg`; partial road marking, small cart, blue board, pole/signs, red equipment/cylinder, parked motorcycles and tall grey building. Supplied metadata: 5.0★ (9), Fertility clinic, Closed / opens 9.00 am.
+- Tiki AGEN 100 ,DEPOK TIMUR — `1000142719.jpg`; Jl. Keadilan Raya / Jl. Tungkal IV context, Indomaret facade and white car, utility pole/wires, passing motorcycle and loaded truck, shop row. Supplied metadata: 5.0★ (10), Shipping service, Closed / opens 9.00 am.
+- Tanaya — `1000142714.jpg`; partial ...an Raya marking, pushcart and blue board, dense utility wires, red equipment outside two-storey shophouse, parked motorcycles and distant kiosk row.
+- LAUNDRY CIMANUK — `1000142713.jpg`; tall dark-grey retail building with clothing mannequins and IMPORTED CLOTHES sign, closed yellow roller door, partial ...10.000 banner, motorcycles and distant cart; white car in upper right. Supplied metadata: 3.5★ (6), Laundry service, Open / closes 9.00 pm.
+
+### Jl. Blora 4 / Jl. Kemiri Muka / Jl. Swadaya Raya
+- AR-Rohmah frozen food — `1000142733.jpg`; Jl. Blora 4 marking, rusted tin-roof stalls with blue tarp, orange/blue sacks or bundles, wooden bench and woven basket; tall white building with open parking structure behind.
+- Posko Tibsar — `1000142732.jpg`; Jl. Blora 4 marking, small blue building with tin roof and Indonesian flag, motorcycles, stalls and tall white building/palm trees behind. Supplied metadata: 5.0★ (1), Open now.
+- Sanim — `1000142731.jpg`; rusted corrugated kiosk with blue banner partly reading PEMER... / Mari K... / PENGELOLAAN PASAR RAKYAT..., orange tarp and blue covered cart/table. Supplied metadata: 3.0★ (1), Grocery store, Open now.
+- Toko Plastik Abu Bakar — `1000142730.jpg`; orange-awning kiosk stocked with plastic goods, food/drink packaging, shelves, boxes, white buckets/jerrycans and motorcycle.
+- Gudang Kelapa Kembar Jaya — `1000142729.jpg`; Jl. Kemiri Muka marking, large tree, black pickup and yellow box truck beside blue-tarp stalls, pedestrians/riders and long stall row. Supplied category/timing: Convenience store · 1 hr 10 min · Open 24 hours.
+- Warteg Toha — `1000142728.jpg`; Jl. Kemiri Muka marking, tin/blue-tarp stall row, cart/becak-like wheels, long row of parked motorcycles and overhead wires.
+- Berkah Toko — `1000142727.jpg`; close view of one-storey corrugated kiosk with open roller door, small boxes, person in blue shirt, green/grey buildings behind and overhead wires.
+- Ibu Sri — `1000142726.jpg`; Jl. Swadaya Raya marking, white truck box, covered stall/cart, parked motorcycles, white city car/MPV and multi-storey building.
+- WARUNG AGUS — `1000142725.jpg`; small blue kiosk with blue roller door, drink shelves, BENSIN panel, hanging colorful toys/balls and wooden bench; adjacent brown iron-gated house.
+- Pangkas Rambut 2 Sahabat — `1000142724.jpg`; Jl. Swadaya Raya marking, red truck, parked motorcycles, people by roadside and blue/tin-roof stalls.
+
+**Depok pin/identity review notes (not resolved):**
+- Repeated labels across distinct frames include KLINIK DOKTER UMUM, Handi Speedshop, Kevin Tailor, Tiki AGEN 100, Razer Gaming and LKP Raikarti. Do not deduplicate without comparing original screenshots, pin positions and capture direction.
+- Momo Mini Mart's supplied category (Children's clothing store) does not intuitively match the Mini Mart label; preserve raw map metadata and storefront evidence separately.
+- Visible Animality, PELANGI, WAN steak corner, IMPORTED CLOTHES, J&T CARGO, PHD, TIKI and other banners are scene evidence, not automatic proof of the map POI's exact unit.
+- Similar truck, kiosk, billboard or telecom-tower backgrounds can help compare viewpoints but do not establish a duplicate by themselves.
+
+## 3.2 Further Lampung / Pringsewu observations — July 2026
+
+### Rantau Tijang–Gedongtataan / Jl. Ahmad Yani (first 10 observations)
+- Sania Store — `1000142270_3.jpg`; three adjoining roof-tile shop units with green, dark-brown and red roller doors; SANIA STORE and APPLE HOUSE boards, PDAM post, open yard, blue-red house behind and dense overhead wires. Supplied category/timing: Clothing store · 7 hr 41 min.
+- Adank's Shop — `1000142269_3.jpg`; two-storey gable-roof building with ground-floor kiosk/veranda, low fence/plants, silver car and motorcycle, solar-panel streetlight, passing riders on Rantau Tijang–Gedongtataan corridor and distant telecom tower. Supplied category/status: Clothing store, Open / closes 10.00 pm · 7 hr 43 min.
+- NYONYA HARUM — `1000142268_3.jpg`; similar angled corridor view with two-storey building, tin-roof kiosk, silver car/motorcycle, solar streetlight, riders and distant tower. Keep distinct from Adank's Shop pending pin comparison.
+- AMPERA Bang Komeng — `1000142267_3.jpg`; white one-storey building with concrete columns and corrugated awning, green sheet at left, red-yellow IKS AL... banner and list of furniture/joinery items, open gravel/soil yard and wires. Supplied category/timing: Restaurant · 7 hr 43 min.
+- Genteng Mantili Rahman — `1000142266_3.jpg`; tiled-roof property with low brick/iron fence and concrete posts, blue kiosk/container, MINI ATM banner, Pucuk HARUM and AMPERA BANG KOMENG boards, overhead wires. Supplied category/timing: Roofing supply store · 7 hr 42 min.
+- Gading vape store pringsewu — `1000142265_3.jpg`; Jl. Ahmad Yani marking, kiosk row with GIANT CELL 2 / SERVICE HP board, orange roller door, CUCI STEAM standing sign and bench, white car and passing rider.
+- Suzuki Lampung — `1000142264_3.jpg`; white-blue two-storey dealer/workshop, blue roller door, black fence, SUZUKI / MOBIL / PENJUALAN totem and PERSADA LAMPUNG RAYA board. Supplied metadata string includes Toyota Auto2000 · Suzuki Lampung · 5.0★ (1), Suzuki dealer, Closed / opens 8.00 am Thu; retain the apparent multi-entity metadata as raw data, not resolved identity.
+- Persada Lampung Raya — `1000142263_3.jpg`; similar Suzuki / Persada dealer frontage and black fence, utility pole/wires and structure/tarp at right. Supplied metadata: 5.0★ (2), Car dealer, Open 24 hours.
+- PENAMART PRINGSEWU — `1000142262_3.jpg`; two-storey tiled-roof building, dark ground-floor awning, partial ...SAYA board, silver car/motorcycles, plants, low wall with red banner, coconut tree, solar streetlight and partial ...Gedongtataan marking. Supplied metadata: 5.0★ (1), Office supply store.
+- TOKO BANGUNAN MAKMUR — `1000142260_3.jpg`; yellow-cab dump truck carrying bagged/plastic-covered material, houses and blue BAKSO... kiosk in background, overhead wires. Supplied category/timing: Building materials store · 7 hr 44 min · Closed / opens 8.00 am Thu.
+
+### Jl. Ahmad Yani / Rantau Tijang–Gedongtataan (second 10 observations)
+- Warung Makan Bu Mur — `1000142259.jpg`; one-storey tin-awning eatery with yellow-brown roller door and banner, lane at left, green-yellow open truck body at right, tiled-roof homes and dense wires. Supplied metadata: 1.0★ (1), Diner.
+- Bebek Belvr Pringsewu — `1000142258.jpg`; black MPV passing, white one-storey building with red door, open dirt yard, tin-roof shop row, AC banner and vertical bek Belvr / MUSHOLA / LAYGROUND board. Supplied metadata: 4.6★ (214), Restaurant, Rp 25–50K, Open / closes 9.30 pm.
+- Ikan Hias Agung Akuarium — `1000142257.jpg`; Jl. Ahmad Yani marking, black MPV and white car passing, white flat-roof building with red door and open yard, overhead wires. Supplied metadata: 5.0★ (2), General store, Open / closes 9.00 pm.
+- Aneka Keripik Arka Jaya Oleh Oleh Lampung — `1000142256.jpg`; red-cab/yellow-bed dump truck on dirt/gravel, kiosk row, round signpost and blue OLEH-OLEH... board, dark car, tall telecom tower, used tires and overhead wires. Supplied metadata: 4.6★ (35), Deli, Rp 25–50K, Open / closes 9.00 pm.
+- MIXSUM DIMSUM PRINGSEWU — `1000142255.jpg`; similar scene with yellow-bed dump truck, round signpost, blue OLEH-OLEH... board, red-yellow logo board, telecom tower, partial Jl. A... marking and solar streetlight.
+- Pondok Berkah Lesehan — `1000142254.jpg`; gable-roof restaurant/lesehan with corrugated awning, rolled white curtains, ventilated brick fence, open dirt yard, coconut tree, shrubs and wires.
+- Adank's Shop — `1000142253.jpg`; Rantau Tijang–Gedongtataan corridor, two-storey building, ATM board and green kiosk, solar streetlight, passing riders and distant SUZUKI totem.
+- Genteng Mantili Rahman — `1000142252.jpg`; silver-gold MPV parked in gravel yard before tiled-roof building with brown wooden door, blue kiosk/container, MINI ATM board, Pucuk HARUM billboard and wires. Supplied category/timing: Roofing supply store · 7 hr 46 min.
+- AMPERA Bang Komeng — `1000142251.jpg`; similar yard and parked silver-gold MPV, blue kiosk and MINI ATM board, tiled-roof buildings in distance, partial Jl. Ah... marking and wires. Supplied category/timing: Restaurant · 7 hr 46 min.
+- Joejoe Petshop — `1000142250.jpg`; tiled-roof building with PRASMANAN banner, bamboo/woven gazebo, paved yard, motorcycles by red roller door, concrete marker 36 / 650 and woven basket. Supplied category/timing: Pet supply store · 7 hr 46 min.
+
+### Jl. Ahmad Yani, Pringsewu (third 10 observations)
+- 502 Jl. Ahmad Yani — `1000142236.jpg`; one-storey shop with Omada / VIGI / tapo / PROTON CCTV PRINGSEWU and Dahua signs, glass door, dark roller door, tall dark-framed sign, ATM / AgenBRILink MINI ATM posts, blue-white kiosk and wires. Supplied map text: 5 months ago · See more dates.
+- Kamiko Collection — `1000142235.jpg`; Jl. Ahmad Yani marking, motorcyclists and box truck with green-yellow character artwork, blue ATM kiosk and round sign, shop row, distant Indomaret board and dense wires. Supplied metadata: 5.0★ (1), Clothing store, Open 24 hours.
+- Warung sate mbah kakung — `1000142234.jpg`; one-storey tin/tile-roof eatery with twisted iron fence and motorcycle under awning, two-storey building with green-yellow dome/ornament behind, blue ATM kiosk and round sign, overhead wires.
+- JNE Pringsewu — `1000142237.jpg`; paved forecourt between blue walls, white-red-blue two-storey JNE EXPRESS office, motorcycle, orange kiosk with partial ...NITA sign, tiled-roof building and vehicle fronts at lower left.
+- KSPPS BMT Fajar Bina Sejahtera Pringsewu — `1000142233.jpg`; orange-grey two-storey building with hipped/tile roof, dark car in open yard, trees, motorcycle canopy, green-white building behind and overhead wires. Supplied metadata: 5.0★ (9), Bank, Closed / opens 8.00 am Thu.
+- MAJU SEJAHTERA BAN — `1000142232.jpg`; grey wall with green pillars, large tree, yellow sign/banner post, green gate pillar, orange-yellow building, small hydrant/post and dirt/gravel yard.
+- Chocago Style — `1000142231.jpg`; one-storey tiled-roof kiosk with CHOCAGO STYLE blue-red banner and clothing rack, standing CHOCAGO STYLE board, NOTARIS ARIE OKTARA, S.H., M.Kn. and LESEHAN BAITUNA boards, large billboard and green-yellow building behind.
+- Rajawali Nusantara (Ikan bakar & pecel lele) — `1000142230.jpg`; broad concrete/gravel forecourt, roofed shop row with cream roller doors and low wood/iron barrier, parked motorcycle, white building with colorful mural and plastic chairs, overhead wires.
+- Mie Teluk Sidoharjo — `1000142229.jpg`; paved lot with yellow parking lines, cars/motorcycles and pedestrian, three-storey white-green building with climbing plants at ground floor, blue facade and curved white building, overhead wires.
+- Baruddin — `1000142228.jpg`; one-storey tiled/tin-roof kiosk row, blue-green roller doors, goods/drinks display, CRYSTALIN banner, long table/benches and small cart. Supplied category/timing: Kiosk · 7 hr 48 min.
+
+**Lampung candidate relations (not merged):**
+- Adank's Shop `1000142269_3.jpg` and NYONYA HARUM `1000142268_3.jpg`: similar corridor/building context; verify pin and storefront assignment.
+- Suzuki Lampung `1000142264_3.jpg` and Persada Lampung Raya `1000142263_3.jpg`: same described Suzuki/Persada dealer frontage; preserve both POI labels until pin identities are checked.
+- AMPERA Bang Komeng `1000142267_3.jpg`, Genteng Mantili Rahman `1000142266_3.jpg`, `1000142252.jpg` and `1000142251.jpg`: overlapping yard / MINI ATM / AMPERA sign context; possible adjacent or reverse-angle observations, not proof of a single POI.
+- Aneka Keripik Arka Jaya `1000142256.jpg` and MIXSUM DIMSUM `1000142255.jpg`: same described dump-truck / OLEH-OLEH sign / telecom-tower context; likely overlapping viewpoints or neighboring POIs, not merged.
+- Adank's Shop `1000142253.jpg` and `1000142269_3.jpg`: repeated label on same named corridor; exact same capture position/POI not established.
+- The supplied Suzuki Lampung metadata includes Toyota Auto2000 as well as Suzuki Lampung; flag as possible mixed/compound map metadata, not a confirmed business relationship.
+
+## 7. Intake update — current batch summary and limitations
+
+- Newly transcribed in this update: 40 Depok screenshot observations (`1000142690.jpg` through `1000142724.jpg`, with gaps in numbering) and 30 Lampung/Pringsewu observations (`1000142228.jpg` through `1000142270_3.jpg`, with gaps and mixed suffixes).
+- Total newly added observations in this update: **70**.
+- All new observations are text transcriptions of the user's descriptions. Original screenshot binaries were not uploaded by this GitHub update.
+- The user-supplied ratings, categories, hours and timing strings are preserved as reported; they have not been independently checked and may represent map metadata rather than what is visible in Street View.
+- No latitude/longitude, exact pin offsets, address validation, live business status, or final deduplication has been established.
+- Continue keeping Depok (February 2024) and Lampung/Pringsewu (July 2026) as separate regional datasets.
