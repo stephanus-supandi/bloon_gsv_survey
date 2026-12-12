@@ -139,3 +139,139 @@ Before promoting any record to verified status:
 - **Publication status:** internal working notes only; not a verified business directory or definitive map.
 
 The purpose of this file is to preserve the current intake without converting provisional interpretations into established facts.
+
+
+---
+
+# Addendum — Further Hendon NW4 intake (2026-12-12)
+
+**Status:** USER-SUPPLIED SCREENSHOT INTERPRETATION — NOT INDEPENDENTLY VERIFIED  
+**New coverage:** Parson Street (B552), Sunny Gardens Road / Sunny Gardens Parade, Rowsley Avenue, Shirehall Lane, Bell Lane and Brent Street.  
+**Reported imagery span after this batch:** August 2008 to October 2026.
+
+This addendum preserves the additional identifications supplied after the initial intake. Where it supersedes an earlier provisional interpretation, the earlier note is retained for auditability and the correction is stated explicitly below.
+
+## 11. Church Road west end — Miss Kitchen / The Fort resolution
+
+The latest supplied interpretation resolves the earlier approximate Miss Kitchen pin:
+
+| Reported address | Candidate business / identity | Reported details | Intake status |
+|---|---|---|---|
+| 87–89 Church Road, NW4 4DP | The Fort London | Black-and-gold frontage; café, cuisines and cocktails; modern café / restaurant / cocktail venue with Indian cuisine | Candidate identification; not independently checked |
+| Same reported frontage, 87–89 Church Road | Miss Kitchen (older listing / pin) | Earlier listing reportedly marked temporarily closed | User-supplied interpretation says this is the same unit as The Fort, suggesting a rebrand or listing transition |
+| 85 / 85A Church Road | William Hill | Betting shop immediately beside the reported The Fort frontage | Previously recorded candidate identification |
+
+**Correction to Section 6:** the earlier Bamboo Spa at No. 83 and It's Pizza Time at No. 83A remain separate candidate records. The latest interpretation places The Fort / former Miss Kitchen at approximately Nos. 87–89, not No. 83. Treat the identity relationship as a **reported rebrand / same-frontage hypothesis**, pending confirmation from dated imagery and business records.
+
+## 12. Parson Street (B552) — even-side commercial row
+
+The supplied interpretation describes Parson Street as the B552, with the even-numbered commercial frontage running between the Finchley Lane end and the Great North Way / Hendon Way side. The following order is transcribed from the supplied notes; direction and exact frontage should be checked against the original panoramas.
+
+| Reported address | Candidate business | Reported details | Intake status |
+|---|---|---|---|
+| 6 Parson Street, NW4 1QB | Hillside Wines | Off-licence; phone 020 8203 5542; “OFF LICENCE OPEN” sign | Candidate identification |
+| 8 Parson Street, NW4 1QB | Simmys Wigs London | Wig shop / salon; phone 020 8202 5263; screenshot reportedly showed 4.8★ / 51 reviews; wig fitting consultations mentioned | Candidate identification |
+| 10 Parson Street | House of Lancry | Modest-fashion boutique; black frontage with “10 Parson Street” lettering | Candidate identification |
+| 12 Parson Street, NW4 1QD | The Laundry | Laundry / dry-cleaning; phone 020 8203 8685; blue awning | Candidate identification |
+| 14 Parson Street, NW4 1QB | MBL Salon (Mitra Beauty Land) | Beauty / laser-hair-removal salon; phone 020 8201 7374; screenshot reportedly showed 4.8★ / 237 reviews | Candidate identification |
+| 16 Parson Street, NW4 1QB | BOOST Physio | Physiotherapy; phone 020 8201 7788; white frontage | Candidate identification |
+| 18 Parson Street, NW4 1QB (reported) | Impala Interiors | Bespoke furniture / upholstery shopfront; shuttered in supplied image | Candidate identification; current trading status unverified |
+| 20 Parson Street, NW4 1QB | Jayson Russell | Independent estate agent; phone 020 8202 1111; screenshot reportedly showed 3.9★ / 60 reviews | Candidate identification |
+| 22–24 Parson Street, NW4 1QB | Hendon Central Tyres & Alignment Centre | Tyre / alignment centre; phone 020 3302 8131; reported hours 08:00–19:00 | Candidate identification |
+
+An earlier image showed a green-logo frontage between Boost Physio and The Laundry, initially unpinned. The later supplied interpretation identifies this as **MBL Salon at No. 14**. Preserve the earlier uncertainty as intake history; use the later candidate identification for the working sequence.
+
+The reported even-side sequence from the Finchley Lane end is: **Hillside Wines (6) → Simmys Wigs (8) → House of Lancry (10) → The Laundry (12) → MBL Salon (14) → BOOST Physio (16) → Impala Interiors (18) → Jayson Russell (20) → Hendon Central Tyres (22–24)**.
+
+## 13. Parson Street — odd / residential side
+
+| Reported address | Candidate place | Reported details | Intake status |
+|---|---|---|---|
+| Fordfield Cottage, 11 Parson Street | Buro One Architects Ltd | Architect's office in a terraced house near Florence Street junction; Companies House record reportedly exists | Candidate identification; company/address claim not independently checked |
+
+The supplied notes place this on the odd-numbered / residential side, opposite the even-side commercial row. Do not infer a precise entrance or coordinates without the source image or a reliable address record.
+
+## 14. Sunny Gardens Road / Sunny Gardens Parade / Rowsley Avenue
+
+| Reported address | Candidate place | Reported details | Intake status |
+|---|---|---|---|
+| 46–50 Sunny Gardens Road, NW4 1RP | Hendon Hospital | Circle Health Group private hospital; supplied notes say main entrance is on Rowsley Avenue; phone 020 8457 4500; CQC rating reported as Good | Candidate identification; entrance, phone and CQC claim need current source check |
+| 5 Sunny Gardens Parade, NW4 1JA | Broits / Broits Heating & Plumbing Ltd | Heating and plumbing firm; phone 020 8203 3737; supplied notes say trading at this address since 1960 and office hours Mon–Fri 08:30–17:30 | Candidate identification; history and hours not independently checked |
+| 3 Sunny Gardens Parade, NW4 1JA | A1 Equipment Ltd | “Fun food” equipment supplier (popcorn / candyfloss equipment); phone 020 8202 3928 shown on fascia | Candidate identification |
+| 10 Great North Way, NW4 1HY (reported current listing) | GoldenClean | Cleaning business; earlier March 2021 pin reportedly pointed at the A1 Equipment Ltd frontage at 3 Sunny Gardens Parade | Historical pin / current listing distinction reported; needs source check |
+
+A controlled-parking-zone sign mentioning event-day restrictions was visible beside the Sunny Gardens Parade frontage. This is an observed sign description, not a verified statement of current restrictions or event dates.
+
+The hospital's reported main entrance on Rowsley Avenue should be treated separately from its postal / site address on Sunny Gardens Road.
+
+## 15. Shirehall Estate — residential address pin
+
+| Reported address | Candidate place | Reported details | Intake status |
+|---|---|---|---|
+| 34 Shirehall Lane, NW4 2PE (reported) | Residential property / address pin | Shirehall Estate, near Park View Gardens junction; no business identified; imagery reported June 2015 | Residential-only candidate; exact address and postcode not independently checked |
+
+The supplied notes also associate Park View Gardens with postcode NW4 2PN. This is retained as contextual address information only. Do not create a business record for this pin.
+
+## 16. Bell Lane / Brent Street
+
+| Reported address | Candidate place | Reported details | Intake status |
+|---|---|---|---|
+| Brent Street, NW4 2NR | Hendon House | Three-storey brick mansion block / flats with white balconies; imagery reportedly shows the building | Candidate building identification; exact street number not supplied |
+| 95 Bell Lane, NW4 2AR | KSRI Solicitors | Solicitors; screenshot reportedly showed 3.7★ / 6 reviews and opening time 10:30; imagery reported August 2008 | Candidate identification |
+| 95 Bell Lane (same reported address) | Goldman chiropody / podiatry practice | Black awning reportedly reads “CHIROPODIST 8202 6008” | Candidate identification; exact business name and shared-address arrangement unverified |
+| Nearby, exact number unknown | Unidentified computer shop | Partial fascia reportedly reads “…COMPUTERS …1166” | Unidentified; do not infer business name or address |
+| 83 Bell Lane, NW4 2AS | Urja News | Newsagent; phone 020 8203 1471; screenshot reportedly showed 5.0★ / 2 reviews and opening time 07:00; Oyster ticket stop reported | Candidate identification |
+
+The supplied historical context distinguishes the modern Hendon House block on Brent Street from the historic Hendon House associated with cartographer John Norden, reportedly demolished and replaced by Hendon School. This historical identification has not been independently checked in this intake and should not be merged into the building record without sources.
+
+## 17. Reported imagery chronology — expanded
+
+| Reported capture date | Reported coverage |
+|---|---|
+| August 2008 | 95 Bell Lane / KSRI Solicitors frontage |
+| June 2015 | 34 Shirehall Lane residential pin; some side-street views |
+| March 2021 | GoldenClean pin / A1 Equipment Ltd frontage (reported) |
+| September 2024 | Urja News at 83 Bell Lane and other Hendon views |
+| July 2025 | Some Church Road strip views |
+| October 2025 | Hendon Bagel Bakery frontage and other parade views |
+| September 2026 | Kwik Fit / Great North Way and some parade views |
+| October 2026 | Sutton Parade, Church Road and Parson Street commercial frontages |
+
+Dates are transcribed from the supplied screenshot descriptions. They have not been independently extracted from Google Street View metadata.
+
+## 18. Updated geographic coverage
+
+The working Hendon intake now includes the following branches and clusters:
+
+- **Great North Way / A1 / Copthall:** Kwik Fit and pedestrian footbridge.
+- **Church Road / A504:** Sutton Parade, middle strip, Johns Avenue / Hendon Central west end, Wohl Court and The Claddagh Ring.
+- **Parson Street / B552:** even-side commercial row from Hillside Wines to Hendon Central Tyres; Buro One Architects on the odd / residential side.
+- **Sunny Gardens Road / Parade:** Hendon Hospital site frontage, Broits and A1 Equipment Ltd; GoldenClean historical/current-location distinction.
+- **Rowsley Avenue:** reported main entrance approach for Hendon Hospital.
+- **Shirehall Estate:** residential pin at 34 Shirehall Lane.
+- **Bell Lane / Brent Street:** KSRI Solicitors, Goldman chiropody frontage, Urja News, unidentified computer shop and Hendon House block.
+
+## 19. Updated reconciliation queue
+
+In addition to the checks in Section 9:
+
+1. Confirm whether The Fort London and the former Miss Kitchen listing represent a genuine rebrand / same unit at 87–89 Church Road, using dated frontage images and independent business records.
+2. Verify Parson Street numbering, postcode assignments and the B552 route against authoritative mapping.
+3. Check whether Impala Interiors is still trading; a shuttered image alone does not establish closure.
+4. Verify Buro One Architects Ltd's registered office / trading address separately from the visible house frontage.
+5. Confirm Hendon Hospital's current entrance arrangements, official address, telephone number and CQC record from current primary sources.
+6. Verify Broits' claimed trading history since 1960 and the Sunny Gardens Parade address.
+7. Distinguish A1 Equipment Ltd at 3 Sunny Gardens Parade from GoldenClean's reported 10 Great North Way listing; do not merge them based on an old map pin.
+8. Confirm the Bell Lane shop numbers, shared frontage/address arrangements and the Goldman chiropody business identity.
+9. Treat Hendon House on Brent Street as a building identification, not automatically as the historic Hendon House site.
+10. Keep the Shirehall Lane pin classified as residential unless evidence identifies a business there.
+
+## 20. Addendum provenance
+
+- **Source for this addendum:** user-provided narrative summaries of Street View screenshots in the ChatGPT conversation dated 2026-12-12.
+- **Independent web verification performed for this addendum:** none.
+- **Original image files stored here:** none.
+- **Coordinates stored here:** none.
+- **Publication status:** internal working notes only; not a verified business directory or definitive map.
+
+This addendum expands the original intake while preserving uncertainty, historical imagery dates and unresolved address conflicts.
