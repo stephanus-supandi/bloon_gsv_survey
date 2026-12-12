@@ -238,3 +238,7 @@ Repository: `stephanus-supandi/bloon_gsv_survey`
 - [Recent frame-level observation register](indexes/recent_observation_register.csv) — 55 user-described frame observations plus 12 user-reported duplicate file aliases from the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake.
 - [Index methodology and caveats](indexes/README.md).
 - [2026-12-06 cross-area intake note](field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md).
+
+## Recent international intake — Providence
+
+- [Providence, Rhode Island — College Hill / Brown University / RISD GSV intake (2026-12-12)](field-notes/international/2026-12-12_providence-college-hill-rhode-island-gsv-intake.md) — preserves 20 user-described location entries across Angell/Brook, central Providence, RISD, and Benefit Street; records reported screenshot clock times 11:13–11:19, imagery epochs 2022–October 2025, and a separate 2015 Memorial Boulevard / Providence River gondola image. The approximately 155-point Rengat–Bekasi–Providence total remains an unaudited estimate; no coordinates, stable POI IDs, or master CSV changes.
