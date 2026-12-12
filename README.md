@@ -234,7 +234,7 @@ Repository: `stephanus-supandi/bloon_gsv_survey`
 
 ## Cross-area master indexes
 
-- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 187 source-document paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
+- [Repository-wide source-document catalogue](indexes/master_source_index.csv) — 191 source-document/data paths indexed across field notes, inventories, reports, cases, and essays. This is a document catalogue, not a fully normalized POI table.
 - [Recent frame-level observation register](indexes/recent_observation_register.csv) — 55 user-described frame observations plus 12 user-reported duplicate file aliases from the 2026-12-06 Cainta / Anaheim Hills / Cardiff intake.
 - [Index methodology and caveats](indexes/README.md).
 - [2026-12-06 cross-area intake note](field-notes/international/2026-12-06_cainta-anaheim-cardiff-cross-area-incremental-intake.md).
@@ -242,3 +242,13 @@ Repository: `stephanus-supandi/bloon_gsv_survey`
 ## Recent international intake — Providence
 
 - [Providence, Rhode Island — College Hill / Brown University / RISD GSV intake (2026-12-12)](field-notes/international/2026-12-12_providence-college-hill-rhode-island-gsv-intake.md) — preserves 20 user-described location entries across Angell/Brook, central Providence, RISD, and Benefit Street; records reported screenshot clock times 11:13–11:19, imagery epochs 2022–October 2025, and a separate 2015 Memorial Boulevard / Providence River gondola image. The approximately 155-point Rengat–Bekasi–Providence total remains an unaudited estimate; no coordinates, stable POI IDs, or master CSV changes.
+
+## International intake — 2026-12-12
+
+- [Novokuznetsk, Russia — multi-batch GSV intake and conservative deduplication](field-notes/international/2026-12-12_novokuznetsk-russia-multi-batch-gsv-intake-dedup.md) — consolidates the user-described Russia batches, separates candidate places from repeat observations, and leaves addresses, coordinates, stable IDs, and verified POI counts unset.
+- [Novokuznetsk provisional candidate register](data/russia_novokuznetsk/gsv_intake_2026-12-12.csv) — one row per consolidated named candidate, with reported imagery period, historical listing metadata, and explicit deduplication / verification status.
+- [Donetsk, Ukraine — map-only outlier](field-notes/international/2026-12-12_donetsk-ukraine-map-only-outlier.md) — keeps the Kuchumova St map-view item separate from Novokuznetsk; not counted as a Street View or POI observation.
+- [Providence, Rhode Island — College Hill / Brown University / RISD GSV intake](field-notes/international/2026-12-12_providence-college-hill-rhode-island-gsv-intake.md) — existing intake retained separately.
+
+The reported cross-area estimate of approximately 175 points across Rengat, Bekasi, Providence, and Novokuznetsk remains unaudited and must not be represented as 175 verified unique POIs. Donetsk is a separate Ukraine map-only outlier and is excluded from that four-area estimate.
+
